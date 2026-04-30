@@ -1,0 +1,29 @@
+{
+  "chapter": 1,
+  "metadata": {
+    "title_he": "תְּהִלִּים א",
+    "title_en": "Psalm 1",
+    "title_es": "Salmo 1",
+    "title_fr": "Psaume 1",
+    "title_pt": "Salmo 1",
+    "verses_count": 6
+  },
+  "hebrew": {
+    "text": "{א} אַשְׁרֵי הָאִישׁ אֲשֶׁר לֹא הָלַךְ בַּעֲצַת רְשָׁעִים וּבְדֶרֶךְ חַטָּאִים לֹא עָמָד וּבְמוֹשַׁב לֵצִים לֹא יָשָׁב:\n{ב} כִּי אִם בְּתוֹרַת יְהוָה חֶפְצוֹ וּבְתוֹרָתוֹ יֶהְגֶּה יוֹמָם וָלָיְלָה:\n{ג} וְהָיָה כְּעֵץ שָׁתוּל עַל פַּלְגֵי מָיִם אֲשֶׁר פִּרְיוֹ יִתֵּן בְּעִתּוֹ וְעָלֵהוּ לֹא יִבּוֹל וְכֹל אֲשֶׁר יַעֲשֶׂה יַצְלִיחַ:\n{ד} לֹא כֵן הָרְשָׁעִים כִּי אִם כַּמֹּץ אֲשֶׁר תִּדְּפֶנּוּ רוּחַ:\n{ה} עַל כֵּן לֹא יָקֻמוּ רְשָׁעִים בַּמִּשְׁפָּט וְחַטָּאִים בַּעֲדַת צַדִּיקִים:\n{ו} כִּי יוֹדֵעַ יְהוָה דֶּרֶךְ צַדִּיקִים וְדֶרֶךְ רְשָׁעִים תֹּאבֵד:",
+    "verses": [
+      "אַ֥שְֽׁרֵי־הָאִ֗ישׁ אֲשֶׁ֤ר ׀ לֹ֥א הָלַךְ֮ בַּעֲצַ֢ת רְשָׁ֫עִ֥ים וּבְדֶ֣רֶךְ חַ֭טָּאִים לֹ֥א עָמָ֑ד וּבְמוֹשַׁ֥ב לֵ֝צִ֗ים לֹ֣א יָשָֽׁב׃",
+      "כִּ֤י אִ֥ם־בְּתוֹרַ֥ת יְהֹוָ֗ה חֶ֫פְצ֥וֹ וּֽבְתוֹרָת֥וֹ יֶהְגֶּ֗ה יוֹמָ֥ם וָלָֽיְלָה׃",
+      "וְֽהָיָ֗ה כְּעֵץ֮ שָׁת֢וּל עַֽל־פַּלְגֵ֫י־מָ֥יִם אֲשֶׁ֤ר פִּרְי֨וֹ ׀ יִתֵּ֬ן בְּעִתּ֗וֹ וְעָלֵ֥הוּ לֹֽא־יִבּ֑וֹל וְכֹ֖ל אֲשֶׁר־יַעֲשֶׂ֣ה יַצְלִֽיחַ׃",
+      "לֹא־כֵ֥ן הָרְשָׁעִ֑ים כִּ֥י אִם־כַּ֝מֹּ֗ץ אֲֽשֶׁר־תִּדְּפֶ֥נּוּ רֽוּחַ׃",
+      "עַל־כֵּ֤ן ׀ לֹא־יָקֻ֣מוּ רְ֭שָׁעִים בַּמִּשְׁפָּ֑ט וְ֝חַטָּאִ֗ים בַּעֲדַ֥ת צַדִּיקִֽים׃",
+      "כִּֽי־יוֹדֵ֣עַ יְ֭הֹוָה דֶּ֣רֶךְ צַדִּיקִ֑ים וְדֶ֖רֶךְ רְשָׁעִ֣ים תֹּאבֵֽד׃ {פ}"
+    ],
+    "transliteration": "Ashrê haish asher lo halach baatsat reshaim, uvdérech chataim lo amad, uvmoshav letsim lo iashav Ki im betorat A-do-nai chef’tso uvtorato iegue iomam valaila Vehaia keets shatul al palguê máyim, asher pirio yiten beito vealehu lo yibol, vechol asher iaasse iats’líach Lo chen hareshaim, ki im camots asher tidefenu rúach Al ken lo iacúmu reshaim bamishpat, vechataim baadat tsadikim Ki iodêa A-do-nai dérech tsadikim, vedérech reshaim toved"
+  },
+  "translations": {
+    "es": "1. Dichoso es el hombre que no ha andado en el consejo de los malvados, ni se ha parado en la senda de los pecadores, ni sentado en compañía de los mofadores.\n2. En cambio, su deseo se halla en la Torá de Adonái, y en su Torá medita día y noche.\n3. Será cual un árbol plantado junto a corrientes de agua, que da su fruto en su estación adecuada y cuya hoja no se marchita; y todo lo que él hace tendrá éxito.\n4. ¡No así los malvados! Son como la paja que el viento empuja.\n5. Por ello, los malvados no se alzarán en el juicio, ni el pecador [será incluido] en la congregación de los justos.\n6. Pues Adonái conoce la senda del recto, mas el camino del malvado ha de perecer.",
+    "en": "{1} Happy is the one who has not followed the counsel of the wicked,or taken the path of sinners,or joined the company of the insolent;\n{2} rather, this one delights in Hashem’s teaching,and studiesastudies Or “recites”; lit. “utters.” that teaching day and night.\n{3} Such a one is like a tree planted beside streams of water,which yields its fruit in season,whose foliage never fades,and whatever it produces thrives.bit produces thrives Or “he does prospers.”\n{4} Not so the wicked;rather, they are like chaff that wind blows away.\n{5} Therefore the wicked will not survive judgment,nor will sinners, in the assembly of the righteous.\n{6} For Hashem cherishes the way of the righteous,but the way of the wicked is doomed.",
+    "fr": "{1} Heureux l'homme qui ne marche pas selon le conseil des méchants, et qui ne se tient pas dans la voie des pécheurs, et qui ne s'assied pas au banc des moqueurs;\n{2} Mais qui prend son plaisir dans la loi de l'Éternel, et médite sa loi jour et nuit.\n{3} Il sera comme un arbre planté près des eaux courantes, qui rend son fruit dans sa saison et dont le feuillage ne se flétrit point; et ainsi tout ce qu'il fera, prospérera.\n{4} Il n'en sera pas ainsi des méchants; mais ils seront comme la paille que le vent chasse au loin.\n{5} C'est pourquoi les méchants ne subsisteront pas dans le jugement, ni les pécheurs dans l'assemblée des justes.\n{6} Car l'Éternel connaît la voie des justes, mais la voie des méchants périra.",
+    "pt": "{1} Bem-aventurado o homem que não anda segundo o conselho dos ímpios, nem se detém no caminho dos pecadores, nem se assenta na roda dos escarnecedores.\n{2} Antes tem o seu prazer na lei do Senhor, e na sua lei medita de dia e de noite.\n{3} Pois será como a árvore plantada junto a ribeiros de águas, a qual dá o seu fruto no seu tempo; as suas folhas não cairão, e tudo quanto fizer prosperará.\n{4} Não são assim os ímpios; mas são como a moinha que o vento espalha.\n{5} Por isso os ímpios não subsistirão no juízo, nem os pecadores na congregação dos justos.\n{6} Porque o Senhor conhece o caminho dos justos; porém o caminho dos ímpios perecerá."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "chapter": 150,
+  "metadata": {
+    "title_he": "תְּהִלִּים קנ",
+    "title_en": "Psalm 150",
+    "title_es": "Salmo 150",
+    "title_fr": "Psaume 150",
+    "title_pt": "Salmo 150",
+    "verses_count": 6
+  },
+  "hebrew": {
+    "text": "{א} הַלְלוּיָהּ הַלְלוּ אֵל בְּקָדְשׁוֹ הַלְלוּהוּ בִּרְקִיעַ עֻזּוֹ:\n{ב} הַלְלוּהוּ בִגְבוּרֹתָיו הַלְלוּהוּ כְּרֹב גֻּדְלוֹ:\n{ג} הַלְלוּהוּ בְּתֵקַע שׁוֹפָר הַלְלוּהוּ בְּנֵבֶל וְכִנּוֹר:\n{ד} הַלְלוּהוּ בְתֹף וּמָחוֹל הַלְלוּהוּ בְּמִנִּים וְעוּגָב:\n{ה} הַלְלוּהוּ בְצִלְצְלֵי שָׁמַע הַלְלוּהוּ בְּצִלְצְלֵי תְרוּעָה:\n{ו} כֹּל הַנְּשָׁמָה תְּהַלֵּל יָהּ הַלְלוּיָהּ:",
+    "verses": [
+      "הַ֥לְלוּ־יָ֨הּ ׀ הַֽלְלוּ־אֵ֥ל בְּקׇדְשׁ֑וֹ הַֽ֝לְל֗וּהוּ בִּרְקִ֥יעַ עֻזּֽוֹ׃",
+      "הַלְל֥וּהוּ בִגְבוּרֹתָ֑יו הַ֝לְל֗וּהוּ כְּרֹ֣ב גֻּדְלֽוֹ׃",
+      "הַ֭לְלוּהוּ בְּתֵ֣קַע שׁוֹפָ֑ר הַ֝לְל֗וּהוּ בְּנֵ֣בֶל וְכִנּֽוֹר׃",
+      "הַ֭לְלוּהוּ בְּתֹ֣ף וּמָח֑וֹל הַֽ֝לְל֗וּהוּ בְּמִנִּ֥ים וְעֻגָֽב׃",
+      "הַלְל֥וּהוּ בְצִלְצְלֵי־שָׁ֑מַע הַֽ֝לְל֗וּהוּ בְּֽצִלְצְלֵ֥י תְרוּעָֽה׃",
+      "כֹּ֣ל הַ֭נְּשָׁמָה תְּהַלֵּ֥ל יָ֗הּ הַֽלְלוּ־יָֽהּ׃"
+    ],
+    "transliteration": "Shir hamaalot, ashrê col ierê A-do-nai, haholech bidrachav Ieguía capêcha ki tochel, ashrêcha vetov lach Eshtechá keguéfen poriya, beiarketê vetêcha, banêcha kishtilê zetim saviv leshulchanêcha Hine ki chen ievôrach gáver iere A-do-nai Ievarechechá A-do-nai mitsión, ur’e betuv Ierushaláyim col iemê chaiêcha Ur’e vanim levanêcha, shalom al Yisrael"
+  },
+  "translations": {
+    "es": "Alabad a Hashem. Alabad a Hashem en Su santidad, alabadlo en el firmamento de Su poder. Alabadlo por Sus poderosos actos; alabadlo conforme a Su abundante grandeza. Alabadlo con el son del shofar; alabadlo con arpa y lira. Alabadlo con pandero y danza; alabadlo con instrumentos de cuerda y flauta. Alabadlo con platillos resonantes; alabadlo con platillos altisonantes. Que todo ser que tiene alma alabe a Hashem. Alabad a Hashem.",
+    "en": "{1} Hallelujah.Give praise in the divine sanctuary;give praise in the sky, the divine stronghold.\n{2} Give praise for mighty acts;give praise forafor Or “as befits.” exceeding greatness.\n{3} Give praise with blasts of the horn;give praise with harp and lyre.\n{4} Give praise with hand-drum and dance;give praise with lute and pipe.\n{5} Give praise with resounding cymbals;give praise with loud-clashing cymbals.\n{6} Let all that breathes praise Yah.bYah See note at 68.5. Hallelujah.",
+    "fr": "{1} Louez l'Éternel! Louez Dieu pour sa sainteté; louez-le pour cette étendue qu'a faite sa puissance!\n{2} Louez-le pour ses hauts faits; louez-le selon la grandeur de sa majesté!\n{3} Louez-le au son de la trompette; louez-le avec la lyre et la harpe!\n{4} Louez-le avec le tambourin et les danses; louez-le avec les instruments à cordes et la flûte!\n{5} Louez-le avec les cymbales sonores; louez-le avec les cymbales retentissantes!\n{6} Que tout ce qui respire loue l'Éternel! Louez l'Éternel!",
+    "pt": "{1} Louvai ao SENHOR. Louvai a Deus no seu santuário; louvai-o no firmamento do seu poder.\n{2} Louvai-o pelos seus atos poderosos; louvai-o conforme a excelência da sua grandeza.\n{3} Louvai-o com o som de trombeta; louvai-o com o saltério e a harpa.\n{4} Louvai-o com o tamborim e a dança, louvai-o com instrumentos de cordas e com órgãos.\n{5} Louvai-o com os címbalos sonoros; louvai-o com címbalos altissonantes.\n{6} Tudo quanto tem fôlego louve ao Senhor. Louvai ao Senhor."
+  }
+}

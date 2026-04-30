@@ -1,0 +1,34 @@
+{
+  "chapter": 95,
+  "metadata": {
+    "title_he": "תְּהִלִּים צה",
+    "title_en": "Psalm 95",
+    "title_es": "Salmo 95",
+    "title_fr": "Psaume 95",
+    "title_pt": "Salmo 95",
+    "verses_count": 11
+  },
+  "hebrew": {
+    "text": "{א} לְכוּ נְרַנְּנָה לַיהוָה נָרִיעָה לְצוּר יִשְׁעֵנוּ:\n{ב} נְקַדְּמָה פָנָיו בְּתוֹדָה בִּזְמִרוֹת נָרִיעַ לוֹ:\n{ג} כִּי אֵל גָּדוֹל יְהוָה וּמֶלֶךְ גָּדוֹל עַל כָּל אֱלֹהִים:\n{ד} אֲשֶׁר בְּיָדוֹ מֶחְקְרֵי אָרֶץ וְתוֹעֲפוֹת הָרִים לוֹ:\n{ה} אֲשֶׁר לוֹ הַיָּם וְהוּא עָשָׂהוּ וְיַבֶּשֶׁת יָדָיו יָצָרוּ:\n{ו} בֹּאוּ נִשְׁתַּחֲוֶה וְנִכְרָעָה נִבְרְכָה לִפְנֵי יְהוָה עֹשֵׂנוּ:\n{ז} כִּי הוּא אֱלֹהֵינוּ וַאֲנַחְנוּ עַם מַרְעִיתוֹ וְצֹאן יָדוֹ הַיּוֹם אִם בְּקֹלוֹ תִשְׁמָעוּ:\n{ח} אַל תַּקְשׁוּ לְבַבְכֶם כִּמְרִיבָה כְּיוֹם מַסָּה בַּמִּדְבָּר:\n{ט} אֲשֶׁר נִסּוּנִי אֲבוֹתֵיכֶם בְּחָנוּנִי גַּם רָאוּ פָעֳלִי:\n{י} אַרְבָּעִים שָׁנָה אָקוּט בְּדוֹר וָאֹמַר עַם תֹּעֵי לֵבָב הֵם וְהֵם לֹא יָדְעוּ דְרָכָי:\n{יא} אֲשֶׁר נִשְׁבַּעְתִּי בְאַפִּי אִם יְבֹאוּן אֶל מְנוּחָתִי:",
+    "verses": [
+      "לְ֭כוּ נְרַנְּנָ֣ה לַיהֹוָ֑ה נָ֝רִ֗יעָה לְצ֣וּר יִשְׁעֵֽנוּ׃",
+      "נְקַדְּמָ֣ה פָנָ֣יו בְּתוֹדָ֑ה בִּ֝זְמִר֗וֹת נָרִ֥יעַֽ לֽוֹ׃",
+      "כִּ֤י אֵ֣ל גָּד֣וֹל יְהֹוָ֑ה וּמֶ֥לֶךְ גָּ֝ד֗וֹל עַל־כׇּל־אֱלֹהִֽים׃",
+      "אֲשֶׁ֣ר בְּ֭יָדוֹ מֶחְקְרֵי־אָ֑רֶץ וְתוֹעֲפֹ֖ת הָרִ֣ים לֽוֹ׃",
+      "אֲשֶׁר־ל֣וֹ הַ֭יָּם וְה֣וּא עָשָׂ֑הוּ וְ֝יַבֶּ֗שֶׁת יָדָ֥יו יָצָֽרוּ׃",
+      "בֹּ֭אוּ נִשְׁתַּחֲוֶ֣ה וְנִכְרָ֑עָה נִ֝בְרְכָ֗ה לִֽפְנֵי־יְהֹוָ֥ה עֹשֵֽׂנוּ׃",
+      "כִּ֘י־ה֤וּא אֱלֹהֵ֗ינוּ וַאֲנַ֤חְנוּ עַ֣ם מַ֭רְעִיתוֹ וְצֹ֣אן יָד֑וֹ הַ֝יּ֗וֹם אִֽם־בְּקֹל֥וֹ תִשְׁמָֽעוּ׃",
+      "אַל־תַּקְשׁ֣וּ לְ֭בַבְכֶם כִּמְרִיבָ֑ה כְּי֥וֹם מַ֝סָּ֗ה בַּמִּדְבָּֽר׃",
+      "אֲשֶׁ֣ר נִ֭סּוּנִי אֲבֽוֹתֵיכֶ֑ם בְּ֝חָנ֗וּנִי גַּם־רָא֥וּ פׇעֳלִֽי׃",
+      "אַרְבָּ֘עִ֤ים שָׁנָ֨ה ׀ אָ֘ק֤וּט בְּד֗וֹר וָאֹמַ֗ר עַ֤ם תֹּעֵ֣י לֵבָ֣ב הֵ֑ם וְ֝הֵ֗ם לֹא־יָדְע֥וּ דְרָכָֽי׃",
+      "אֲשֶׁר־נִשְׁבַּ֥עְתִּי בְאַפִּ֑י אִם־יְ֝בֹא֗וּן אֶל־מְנוּחָתִֽי׃ {פ}"
+    ],
+    "transliteration": "Lechú neranená lA-do-nai, nariá letsur yish’ênu Necadmá fanav betoda, bizmirot naría lo Ki El gadol A-do-nai, umélech gadol al col elohim Asher beiado mechkerê árets, vetoafot harim lo Asher lo haiam vehu assáhu, veiabéshet iadav iatsáru Bôu nishtachave venichráa, nivrecha lifnê A-do-nai ossênu Ki hu Elohênu, vaanáchnu am mar’ito vetson iado, haiom im becoló tishmáu Al tac’shú levavchem kimrivá, keiom massá bamidbar Asher nissúni avotechêm, bechanúni gam raú faolí Arbaim shaná acut bedor, vaomar am toê levav hem, vehem lo iadeú derachái Asher nishbáti veapí, im ievoún el menuchatí"
+  },
+  "translations": {
+    "es": "Venid, cantemos a A-do-nai; elevemos nuestras voces en júbilo a la Roca de nuestra salvación. Aproximémonos a El con agradecimiento; alcemos nuestras voces a El en cánticos. Porque A-do-nai es un gran Hashem, y un gran Rey sobre todos los seres supremos; en sus manos están las profundidades de la tierra, y las alturas de las montañas son Suyas. Sí, el mar Le pertenece, pues El lo hizo; Sus manos formaron la tierra seca. Venid, prosternémonos e inclinémonos; arrodillémonos ante A-do-nai nuestro Hacedor. Pues El es nuestro Hashem, y nosotros somos el pueblo que El vela, el rebaño que Su mano [guía] — incluso este mismo día, si sólo Su voz escuchareis. No endurezcáis vuestros corazones como en Merivá, como en el día de Masá en el desierto, cuando Me pusieron a prueba vuestros padres; Me probaron pese a que habían visto Mis obras. Cuarenta años reñí con aquella generación; y dije, son un pueblo de corazones errantes, ellos no conocen Mis sendas. Así pues, en Mi enojo juré que no entrarían en Mi lugar de reposo.",
+    "en": "{1} Come, let us sing joyously to Hashem,raise a shout for our rock and deliverer;\n{2} let us come into the divine presence with praise;let us shout out in song!\n{3} For the ETERNAL is a great God,the great ruler of all divine beings.\n{4} In God’s hand are the depths of the earth;the peaks of the mountains are God’s.\n{5} The sea is God’s—the One who made it;and the land, fashioned by God’s hands.\n{6} Come, let us bow down and kneel,bend the knee before the ETERNAL our maker,\n{7} for this One is our God,and we are the people being cared for—the tended flock.O, if you would but heed God’s charge this day:\n{8} Do not be stubborn as at Meribah,as on the day of Massah, in the wilderness,\n{9} when your ancestors put Me to the test,tried Me, though they had seen My deeds.\n{10} Forty years I was provoked by that generation;I thought, “They are a senseless people;they would not know My ways.”\n{11} Concerning them I swore in anger,“They shall never come to My resting-place!”",
+    "fr": "{1} Venez, chantons à l'Éternel; jetons des cris de joie au rocher de notre salut.\n{2} Présentons-nous à lui avec de la reconnaissance, et jetons devant lui des cris de réjouissance avec des psaumes.\n{3} Car l'Éternel est un Dieu grand, il est un grand Roi au-dessus de tous les dieux.\n{4} C'est en sa main que sont les abîmes de la terre; à lui sont les sommets des montagnes.\n{5} A lui appartient la mer, car il l'a faite, et ses mains ont formé la terre.\n{6} Venez, prosternons-nous, inclinons-nous; fléchissons les genoux devant l'Éternel qui nous a faits.\n{7} Car il est notre Dieu, nous sommes le peuple qu'il fait paître et les brebis qu'il conduit.\n{8} Aujourd'hui, si vous entendez sa voix, n'endurcissez pas votre cœur comme à Mériba (Querelle), comme au jour de Massa (Tentation), dans le désert,\n{9} Où vos pères m'ont tenté et m'ont éprouvé, où ils ont aussi vu mes oeuvres.\n{10} Pendant quarante ans j'eus cette génération en dégoût, et je dis: C'est un peuple dont le cœur s'égare; ils n'ont point connu mes voies.\n{11} A qui j'ai juré dans ma colère qu'il n'entreront point dans mon repos!",
+    "pt": "{1} Vinde, cantemos ao SENHOR; jubilemos à rocha da nossa salvação.\n{2} Apresentemo-nos ante a sua face com louvores, e celebremo-lo com salmos.\n{3} Porque o Senhor é Deus grande, e Rei grande sobre todos os deuses.\n{4} Nas suas mãos estão as profundezas da terra, e as alturas dos montes são suas.\n{5} Seu é o mar, e ele o fez, e as suas mãos formaram a terra seca.\n{6} Ó, vinde, adoremos e prostremo-nos; ajoelhemos diante do Senhor que nos criou.\n{7} Porque ele é o nosso Deus, e nós povo do seu pasto e ovelhas da sua mão. Se hoje ouvirdes a sua voz,\n{8} Não endureçais os vossos corações, assim como na provocação e como no dia da tentação no deserto;\n{9} Quando vossos pais me tentaram, me provaram, e viram a minha obra.\n{10} Quarenta anos estive desgostado com esta geração, e disse: É um povo que erra de coração, e não tem conhecido os meus caminhos.\n{11} A quem jurei na minha ira que não entrarão no meu repouso."
+  }
+}

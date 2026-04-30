@@ -1,0 +1,35 @@
+{
+  "chapter": 26,
+  "metadata": {
+    "title_he": "תְּהִלִּים כו",
+    "title_en": "Psalm 26",
+    "title_es": "Salmo 26",
+    "title_fr": "Psaume 26",
+    "title_pt": "Salmo 26",
+    "verses_count": 12
+  },
+  "hebrew": {
+    "text": "{א} לְדָוִד שָׁפְטֵנִי יְהוָה כִּי אֲנִי בְּתֻמִּי הָלַכְתִּי וּבַיהוָה בָּטַחְתִּי לֹא אֶמְעָד:\n{ב} בְּחָנֵנִי יְהוָה וְנַסֵּנִי (צרופה) צָרְפָה כִלְיוֹתַי וְלִבִּי:\n{ג} כִּי חַסְדְּךָ לְנֶגֶד עֵינָי וְהִתְהַלַּכְתִּי בַּאֲמִתֶּךָ:\n{ד} לֹא יָשַׁבְתִּי עִם מְתֵי שָׁוְא וְעִם נַעֲלָמִים לֹא אָבוֹא:\n{ה} שָׂנֵאתִי קְהַל מְרֵעִים וְעִם רְשָׁעִים לֹא אֵשֵׁב:\n{ו} אֶרְחַץ בְּנִקָּיוֹן כַּפָּי וַאֲסֹבְבָה אֶת מִזְבַּחֲךָ יְהוָה:\n{ז} לַשְׁמִעַ בְּקוֹל תּוֹדָה וּלְסַפֵּר כָּל נִפְלְאוֹתֶיךָ:\n{ח} יְהוָה אָהַבְתִּי מְעוֹן בֵּיתֶךָ וּמְקוֹם מִשְׁכַּן כְּבוֹדֶךָ:\n{ט} אַל תֶּאֱסֹף עִם חַטָּאִים נַפְשִׁי וְעִם אַנְשֵׁי דָמִים חַיָּי:\n{י} אֲשֶׁר בִּידֵיהֶם זִמָּה וִימִינָם מָלְאָה שֹּׁחַד:\n{יא} וַאֲנִי בְּתֻמִּי אֵלֵךְ פְּדֵנִי וְחָנֵּנִי:\n{יב} רַגְלִי עָמְדָה בְמִישׁוֹר בְּמַקְהֵלִים אֲבָרֵךְ יְהוָה:",
+    "verses": [
+      "לְדָוִ֨ד ׀ שׇׁפְטֵ֤נִי יְהֹוָ֗ה כִּֽי־אֲ֭נִי בְּתֻמִּ֣י הָלַ֑כְתִּי וּבַיהֹוָ֥ה בָּ֝טַ֗חְתִּי לֹ֣א אֶמְעָֽד׃",
+      "בְּחָנֵ֣נִי יְהֹוָ֣ה וְנַסֵּ֑נִי (צרופה) [צׇרְפָ֖ה] כִלְיוֹתַ֣י וְלִבִּֽי׃",
+      "כִּֽי־חַ֭סְדְּךָ לְנֶ֣גֶד עֵינָ֑י וְ֝הִתְהַלַּ֗כְתִּי בַּאֲמִתֶּֽךָ׃",
+      "לֹֽא־יָ֭שַׁבְתִּי עִם־מְתֵי־שָׁ֑וְא וְעִ֥ם נַ֝עֲלָמִ֗ים לֹ֣א אָבֽוֹא׃",
+      "שָׂ֭נֵאתִי קְהַ֣ל מְרֵעִ֑ים וְעִם־רְ֝שָׁעִ֗ים לֹ֣א אֵשֵֽׁב׃",
+      "אֶרְחַ֣ץ בְּנִקָּי֣וֹן כַּפָּ֑י וַאֲסֹבְבָ֖ה אֶת־מִזְבַּחֲךָ֣ יְהֹוָֽה׃",
+      "לַ֭שְׁמִעַ בְּק֣וֹל תּוֹדָ֑ה וּ֝לְסַפֵּ֗ר כׇּל־נִפְלְאוֹתֶֽיךָ׃",
+      "יְֽהֹוָ֗ה אָ֭הַבְתִּי מְע֣וֹן בֵּיתֶ֑ךָ וּ֝מְק֗וֹם מִשְׁכַּ֥ן כְּבוֹדֶֽךָ׃",
+      "אַל־תֶּאֱסֹ֣ף עִם־חַטָּאִ֣ים נַפְשִׁ֑י וְעִם־אַנְשֵׁ֖י דָמִ֣ים חַיָּֽי׃",
+      "אֲשֶׁר־בִּידֵיהֶ֥ם זִמָּ֑ה וִ֝ימִינָ֗ם מָ֣לְאָה שֹּֽׁחַד׃",
+      "וַ֭אֲנִי בְּתֻמִּ֥י אֵלֵ֗ךְ פְּדֵ֣נִי וְחׇנֵּֽנִי׃",
+      "רַ֭גְלִי עָמְדָ֣ה בְמִישׁ֑וֹר בְּ֝מַקְהֵלִ֗ים אֲבָרֵ֥ךְ יְהֹוָֽה׃ {פ}"
+    ],
+    "transliteration": "Ledavid, shoftêni A-do-nai ki ani betumi haláchti, uvA-do-nai batáchti lo em’ad Bechanêni A-do-nai venassêni, tsarfa chiliotai velibi Ki chasdechá lenégued enai, vehit’haláchti baamitêcha Lo iashavti im metê shav, veim naalamim lo avo Sanêti kehal mereim, veim reshaim lo eshev Erchats benicaion capai, vaassovevá et mizbachacha A-do-nai Lashmía becol todá, ulessaper col nifleotêcha A-do-nai ahavti meon betêcha, umecom mishcan kevodêcha Al teessof im chataim nafshi, veim anshê damim chaiai Asher bidehem zima, viminam maleá shôchad Vaani betumi elech, pedêni vechonêni Ragli ameda vemishor, bemac’helim avarech A-do-nai"
+  },
+  "translations": {
+    "es": "Por David: Júzgame, A-do-nai, pues he caminado en mi inocencia, y en A-do-nai confié, no vacilaré. Examíname, A-do-nai, ponme a prueba, refina mi intelecto y mi corazón. Pues Tu benevolencia está delante de mis ojos, he caminado en Tu verdad. No me senté con hombres falsos, ni me asocié a hipócritas. Odie la compañía de malhechores, y con malhechores no me sentaré. Lavaré mis manos en inocencia, para poder circular Tu altar, A-do-nai. Para dar voz al agradecimiento, y narrar todos Tus actos maravillosos. A-do-nai, amo la casa de Tu residencia, el lugar en que reside Tu gloria. No juntes mi alma con pecadores, ni mi vida con derramadores de sangre. En cuyas manos hay conspiración, cuya diestra está llena de soborno. En cuanto a mí, andaré en mi perfecta inocencia; redímeme y muéstrame favor. Mi pie está asentado en un lugar llano; en las asambleas, bendeciré a A-do-nai.",
+    "en": "{1} Of David.Vindicate me, O ETERNAL One,for I have walked without blame;I have trusted in Hashem;I have not faltered.\n{2} Probe me, O ETERNAL One, and try me,test my heart and mind;aheart and mind Lit. “kidneys and heart.”\n{3} for my eyes are on Your steadfast love;I have set my course by it.bfor my eyes are on Your steadfast love; / I have set my course by it Or “I am aware of Your faithfulness, and always walk in Your true [path].”\n{4} I do not consort with scoundrels,or mix with hypocrites;\n{5} I detest the company of evildoers,and do not consort with the wicked;\n{6} I wash my hands in innocence,and walk around Your altar, O ETERNAL One,\n{7} raising my voice in thanksgiving,and telling all Your wonders.\n{8} O ETERNAL One, I love Your temple abode,the dwelling-place of Your glory.\n{9} Do not sweep me away with sinners,or [snuff out] my life with murderers,\n{10} who have schemes at their fingertips,and hands full of bribes.\n{11} But I walk without blame;redeem me, have mercy on me!\n{12} My feet are on level ground.In assemblies I will bless Hashem.",
+    "fr": "{1} Psaume de David. Éternel, fais-moi justice! Car je marche dans mon intégrité; je mets ma confiance en l'Éternel, je ne chancelle point.\n{2} Éternel, sonde-moi et éprouve-moi; examine mes reins et mon cœur!\n{3} Car ta bonté est devant mes yeux, et je marche dans ta vérité.\n{4} Je ne m'assieds point avec les hommes vains; je ne vais point avec les gens hypocrites.\n{5} Je hais l'assemblée des hommes pervers, et je ne m'assieds point avec les méchants.\n{6} Je lave mes mains dans l'innocence, et je fais le tour de ton autel, ô Éternel!\n{7} Pour éclater en voix d'actions de grâces, et pour raconter toutes tes merveilles.\n{8} Éternel! j'aime le séjour de ta maison, le lieu où ta gloire habite.\n{9} N'assemble pas mon âme avec les pécheurs, ni ma vie avec les hommes sanguinaires,\n{10} Qui ont le crime dans leurs mains, et dont la droite est pleine de présents.\n{11} Mais moi je marche dans mon intégrité; délivre-moi; aie pitié de moi!\n{12} Mon pied se tient ferme dans le droit chemin. Je bénirai l'Éternel dans les assemblées.",
+    "pt": "{1} Julga-me, SENHOR, pois tenho andado em minha sinceridade; tenho confiado também no SENHOR; não vacilarei.\n{2} Examina-me, Senhor, e prova-me; esquadrinha os meus rins e o meu coração.\n{3} Porque a tua benignidade está diante dos meus olhos; e tenho andado na tua verdade.\n{4} Não me tenho assentado com homens vãos, nem converso com os homens dissimulados.\n{5} Tenho odiado a congregação de malfeitores; nem me ajunto com os ímpios.\n{6} Lavo as minhas mãos na inocência; e assim andarei, Senhor, ao redor do teu altar.\n{7} Para publicar com voz de louvor, e contar todas as tuas maravilhas.\n{8} Senhor, eu tenho amado a habitação da tua casa e o lugar onde permanece a tua glória.\n{9} Não apanhes a minha alma com os pecadores, nem a minha vida com os homens sanguinolentos,\n{10} Em cujas mãos há malefício, e cuja mão direita está cheia de subornos.\n{11} Mas eu ando na minha sinceridade; livra-me e tem piedade de mim.\n{12} O meu pé está posto em caminho plano; nas congregações louvarei ao Senhor."
+  }
+}

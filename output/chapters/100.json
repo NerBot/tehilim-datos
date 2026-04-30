@@ -1,0 +1,28 @@
+{
+  "chapter": 100,
+  "metadata": {
+    "title_he": "תְּהִלִּים ק",
+    "title_en": "Psalm 100",
+    "title_es": "Salmo 100",
+    "title_fr": "Psaume 100",
+    "title_pt": "Salmo 100",
+    "verses_count": 5
+  },
+  "hebrew": {
+    "text": "{א} מִזְמוֹר לְתוֹדָה הָרִיעוּ לַיהוָה כָּל הָאָרֶץ:\n{ב} עִבְדוּ אֶת יְהוָה בְּשִׂמְחָה בֹּאוּ לְפָנָיו בִּרְנָנָה:\n{ג} דְּעוּ כִּי יְהוָה הוּא אֱלֹהִים הוּא עָשָׂנוּ (ולא) וְלוֹ אֲנַחְנוּ עַמּוֹ וְצֹאן מַרְעִיתוֹ:\n{ד} בֹּאוּ שְׁעָרָיו בְּתוֹדָה חֲצֵרֹתָיו בִּתְהִלָּה הוֹדוּ לוֹ בָּרְכוּ שְׁמוֹ:\n{ה} כִּי טוֹב יְהוָֹה לְעוֹלָם חַסְדּוֹ וְעַד דֹּר וָדֹר אֱמוּנָתוֹ:",
+    "verses": [
+      "מִזְמ֥וֹר לְתוֹדָ֑ה הָרִ֥יעוּ לַ֝יהֹוָ֗ה כׇּל־הָאָֽרֶץ׃",
+      "עִבְד֣וּ אֶת־יְהֹוָ֣ה בְּשִׂמְחָ֑ה בֹּ֥אוּ לְ֝פָנָ֗יו בִּרְנָנָֽה׃",
+      "דְּע֗וּ כִּֽי־יְהֹוָה֮ ה֤וּא אֱלֹ֫הִ֥ים הֽוּא־עָ֭שָׂנוּ (ולא) [וְל֣וֹ] אֲנַ֑חְנוּ עַ֝מּ֗וֹ וְצֹ֣אן מַרְעִיתֽוֹ׃",
+      "בֹּ֤אוּ שְׁעָרָ֨יו ׀ בְּתוֹדָ֗ה חֲצֵרֹתָ֥יו בִּתְהִלָּ֑ה הוֹדוּ־ל֝֗וֹ בָּרְכ֥וּ שְׁמֽוֹ׃",
+      "כִּי־ט֣וֹב יְ֭הֹוָה לְעוֹלָ֣ם חַסְדּ֑וֹ וְעַד־דֹּ֥ר וָ֝דֹ֗ר אֱמוּנָתֽוֹ׃ {פ}"
+    ],
+    "transliteration": "Mizmor letoda, haríu lA-do-nai col haárets Ivdú et A-do-nai bessimchá, bôu lefanav birmana Deú ki A-do-nai hu Elohim, hu assánu veló anáchnu, amo vetson mar’ito Bôu shearav betoda, chatserotav bit’hila, hôdu ló, barechú shemo Ki tov A-do-nai, leolam chasdo, vead dor vador emunató"
+  },
+  "translations": {
+    "es": "Un Salmo para la ofrenda de agradecimiento: Cantad con júbilo a A-do-nai, toda la tierra. Servid a A-do-nai con alegría, venid ante El con regocijo. Sabed que A-do-nai es Hashem; El nos ha hecho y somos Suyos, Su pueblo y el rebaño de Su pastoreo. Franquead Sus portales con gratitud, Sus atrios con alabanzas; dadle gracias a El, bendecid Su Nombre. Porque A-do-nai es bueno; Su bondad es eterna, y su fidelidad es por todas las generaciones.",
+    "en": "{1} A psalm for praise.afor praise Traditionally “for the thanksgiving offering.” Raise a shout for Hashem, all the earth;\n{2} worship Hashem in gladness;come into the divine presence with shouts of joy.\n{3} Acknowledge that the ETERNAL is God,who made us and to whom we belong,bto whom we belong So qere; kethib and some ancient versions “not we ourselves.” a covenanted people, the flock whom [God] tends.\n{4} Enter the temple’s gates with praise,its courts with acclamation.Give praise!Bless the divine name!\n{5} For Hashem—whose steadfast love is eternal,and whose faithfulness is for all generations—is good.",
+    "fr": "{1} Psaume de louange. Vous, toute la terre, jetez des cris de réjouissance à l'Éternel!\n{2} Servez l'Éternel avec joie; venez devant sa face avec des cris d'allégresse.\n{3} Sachez que l'Éternel est Dieu. C'est lui qui nous a faits, et non pas nous; nous sommes son peuple et le troupeau qu'il fait paître.\n{4} Entrez dans ses portes avec des actions de grâces, dans ses parvis avec la louange; célébrez-le, bénissez son nom\n{5} Car l'Éternel est bon; sa bonté demeure à toujours, et sa fidélité d'âge en âge.",
+    "pt": "{1} Celebrai com júbilo ao SENHOR, todas as terras.\n{2} Servi ao Senhor com alegria; e entrai diante dele com canto.\n{3} Sabei que o Senhor é Deus; foi ele que nos fez, e não nós a nós mesmos; somos povo seu e ovelhas do seu pasto.\n{4} Entrai pelas portas dele com gratidão, e em seus átrios com louvor; louvai-o, e bendizei o seu nome.\n{5} Porque o Senhor é bom, e eterna a sua misericórdia; e a sua verdade dura de geração em geração."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "chapter": 123,
+  "metadata": {
+    "title_he": "תְּהִלִּים קכג",
+    "title_en": "Psalm 123",
+    "title_es": "Salmo 123",
+    "title_fr": "Psaume 123",
+    "title_pt": "Salmo 123",
+    "verses_count": 4
+  },
+  "hebrew": {
+    "text": "{א} שִׁיר הַמַּעֲלוֹת אֵלֶיךָ נָשָׂאתִי אֶת עֵינַי הַיֹּשְׁבִי בַּשָּׁמָיִם:\n{ב} הִנֵּה כְעֵינֵי עֲבָדִים אֶל יַד אֲדוֹנֵיהֶם כְּעֵינֵי שִׁפְחָה אֶל יַד גְּבִרְתָּהּ כֵּן עֵינֵינוּ אֶל יְהוָה אֱלֹהֵינוּ עַד שֶׁיְּחָנֵּנוּ:\n{ג} חָנֵּנוּ יְהוָה חָנֵּנוּ כִּי רַב שָׂבַעְנוּ בוּז:\n{ד} רַבַּת שָׂבְעָה לָּהּ נַפְשֵׁנוּ הַלַּעַג הַשַּׁאֲנַנִּים הַבּוּז לִגְאֵיוֹנִים (לִגְאֵי יוֹנִים):",
+    "verses": [
+      "שִׁ֗יר הַֽמַּ֫עֲל֥וֹת אֵ֭לֶיךָ נָשָׂ֣אתִי אֶת־עֵינַ֑י הַ֝יֹּשְׁבִ֗י בַּשָּׁמָֽיִם׃",
+      "הִנֵּ֨ה כְעֵינֵ֪י עֲבָדִ֡ים אֶל־יַ֤ד אֲֽדוֹנֵיהֶ֗ם כְּעֵינֵ֣י שִׁפְחָה֮ אֶל־יַ֢ד גְּבִ֫רְתָּ֥הּ כֵּ֣ן עֵ֭ינֵינוּ אֶל־יְהֹוָ֣ה אֱלֹהֵ֑ינוּ עַ֝֗ד שֶׁיְּחׇנֵּֽנוּ׃",
+      "חׇנֵּ֣נוּ יְהֹוָ֣ה חׇנֵּ֑נוּ כִּי־רַ֝֗ב שָׂבַ֥עְנוּ בֽוּז׃",
+      "רַבַּת֮ שָֽׂבְעָה־לָּ֢הּ נַ֫פְשֵׁ֥נוּ הַלַּ֥עַג הַשַּֽׁאֲנַנִּ֑ים הַ֝בּ֗וּז (לגאיונים) [לִגְאֵ֥י יוֹנִֽים]׃ {פ}"
+    ],
+    "transliteration": "Davecá leafar nafshi, chaiêni kidvarêcha Derachai siparti vataanêni, lamedeni chukêcha Dérech picudêcha havinêni, veassícha benifleotêcha Dalefa nafshi mituga, caiemêni kidvarêcha Dérech shéker hasser mimêni, vetoratechá chonêni Dérech emuná vachárti, mishpatêcha shivíti Davácti veedevotêcha, A-do-nai al tevishêni Dérech mitsvotêcha aruts, ki tarchiv libi"
+  },
+  "translations": {
+    "es": "Canción de las Ascensiones: A Ti he alzado mis ojos, Tú que estás entronizado en el cielo. En verdad, como los ojos de los siervos se vuelven hacia la mano de sus amos, como los ojos de una criada hacia la mano de su ama, así están nuestros ojos vueltos hacia A-do-nai nuestro Hashem, hasta que El Se apiade de nosotros. Apiádate de nosotros, A-do-nai, apiádate de nosotros, porque nos hemos hartado de humillación. Nuestra alma se ha hartado de la burla de los complacientes, del desprecio de los soberbios.",
+    "en": "{1} A song of ascents.To You, enthroned in heaven,I turn my eyes.\n{2} As the eyes of servants follow their master’s hand,as the eyes of a maid follow the hand of her mistress,so our eyes are toward the ETERNAL our God,awaiting divine favor.\n{3} Show us favor, O ETERNAL One,show us favor!We have had more than enough of contempt.\n{4} Long enough have we enduredthe scorn of the complacent,the contempt of the haughty.",
+    "fr": "{1} Cantique de Maaloth. J'élève mes yeux vers toi, qui habites dans les cieux.\n{2} Voici, comme les yeux des serviteurs regardent à la main de leurs maîtres, et les yeux de la servante à la main de sa maîtresse, ainsi nos yeux regardent à l'Éternel notre Dieu, jusqu'à ce qu'il ait pitié de nous.\n{3} Aie pitié de nous, Éternel, aie pitié de nous, car nous sommes rassasiés de mépris!\n{4} Notre âme est entièrement accablée des injures de ceux qui sont dans l'abondance, du mépris des orgueilleux.",
+    "pt": "{1} A ti levanto os meus olhos, ó tu que habitas nos céus.\n{2} Assim como os olhos dos servos atentam para as mãos dos seus senhores, e os olhos da serva para as mãos de sua senhora, assim os nossos olhos atentam para o SENHOR nosso Deus, até que tenha piedade de nós.\n{3} Tem piedade de nós, ó Senhor, tem piedade de nós, pois estamos assaz fartos de desprezo.\n{4} A nossa alma está extremamente farta da zombaria daqueles que estão à sua vontade e do desprezo dos soberbos."
+  }
+}

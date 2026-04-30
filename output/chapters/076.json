@@ -1,0 +1,36 @@
+{
+  "chapter": 76,
+  "metadata": {
+    "title_he": "תְּהִלִּים עו",
+    "title_en": "Psalm 76",
+    "title_es": "Salmo 76",
+    "title_fr": "Psaume 76",
+    "title_pt": "Salmo 76",
+    "verses_count": 13
+  },
+  "hebrew": {
+    "text": "{א} לַמְנַצֵּחַ בִּנְגִינֹת מִזְמוֹר לְאָסָף שִׁיר:\n{ב} נוֹדָע בִּיהוּדָה אֱלֹהִים בְּיִשְׂרָאֵל גָּדוֹל שְׁמוֹ:\n{ג} וַיְהִי בְשָׁלֵם סֻכּוֹ וּמְעוֹנָתוֹ בְצִיּוֹן:\n{ד} שָׁמָּה שִׁבַּר רִשְׁפֵי קָשֶׁת מָגֵן וְחֶרֶב וּמִלְחָמָה סֶלָה:\n{ה} נָאוֹר אַתָּה אַדִּיר מֵהַרְרֵי טָרֶף:\n{ו} אֶשְׁתּוֹלְלוּ אַבִּירֵי לֵב נָמוּ שְׁנָתָם וְלֹא מָצְאוּ כָל אַנְשֵׁי חַיִל יְדֵיהֶם:\n{ז} מִגַּעֲרָתְךָ אֱלֹהֵי יַעֲקֹב נִרְדָּם וְרֶכֶב וָסוּס:\n{ח} אַתָּה נוֹרָא אַתָּה וּמִי יַעֲמֹד לְפָנֶיךָ מֵאָז אַפֶּךָ:\n{ט} מִשָּׁמַיִם הִשְׁמַעְתָּ דִּין אֶרֶץ יָרְאָה וְשָׁקָטָה:\n{י} בְּקוּם לַמִּשְׁפָּט אֱלֹהִים לְהוֹשִׁיעַ כָּל עַנְוֵי אֶרֶץ סֶלָה:\n{יא} כִּי חֲמַת אָדָם תּוֹדֶךָּ שְׁאֵרִית חֵמֹת תַּחְגֹּר:\n{יב} נִדְרוּ וְשַׁלְּמוּ לַיהוָה אֱלֹהֵיכֶם כָּל סְבִיבָיו יוֹבִילוּ שַׁי לַמּוֹרָא:\n{יג} יִבְצֹר רוּחַ נְגִידִים נוֹרָא לְמַלְכֵי אָרֶץ:",
+    "verses": [
+      "לַמְנַצֵּ֥חַ בִּנְגִינֹ֑ת מִזְמ֖וֹר לְאָסָ֣ף שִֽׁיר׃",
+      "נוֹדָ֣ע בִּיהוּדָ֣ה אֱלֹהִ֑ים בְּ֝יִשְׂרָאֵ֗ל גָּד֥וֹל שְׁמֽוֹ׃",
+      "וַיְהִ֣י בְשָׁלֵ֣ם סוּכּ֑וֹ וּמְע֖וֹנָת֣וֹ בְצִיּֽוֹן׃",
+      "שָׁ֭מָּה שִׁבַּ֣ר רִשְׁפֵי־קָ֑שֶׁת מָגֵ֬ן וְחֶ֖רֶב וּמִלְחָמָ֣ה סֶֽלָה׃",
+      "נָ֭אוֹר אַתָּ֥ה אַדִּ֗יר מֵֽהַרְרֵי־טָֽרֶף׃",
+      "אֶשְׁתּֽוֹלְל֨וּ ׀ אַבִּ֣ירֵי לֵ֭ב נָמ֣וּ שְׁנָתָ֑ם וְלֹֽא־מָצְא֖וּ כׇל־אַנְשֵׁי־חַ֣יִל יְדֵיהֶֽם׃",
+      "מִ֭גַּעֲרָ֣תְךָ אֱלֹהֵ֣י יַעֲקֹ֑ב נִ֝רְדָּ֗ם וְרֶ֣כֶב וָסֽוּס׃",
+      "אַתָּ֤ה ׀ נ֥וֹרָא אַ֗תָּה וּמִֽי־יַעֲמֹ֥ד לְפָנֶ֗יךָ מֵאָ֥ז אַפֶּֽךָ׃",
+      "מִ֭שָּׁמַיִם הִשְׁמַ֣עְתָּ דִּ֑ין אֶ֖רֶץ יָֽרְאָ֣ה וְשָׁקָֽטָה׃",
+      "בְּקוּם־לַמִּשְׁפָּ֥ט אֱלֹהִ֑ים לְהוֹשִׁ֖יעַ כׇּל־עַנְוֵי־אֶ֣רֶץ סֶֽלָה׃",
+      "כִּֽי־חֲמַ֣ת אָדָ֣ם תּוֹדֶ֑ךָּ שְׁאֵרִ֖ית חֵמֹ֣ת תַּחְגֹּֽר׃",
+      "נִ֥דְר֣וּ וְשַׁלְּמוּ֮ לַיהֹוָ֢ה אֱֽלֹהֵ֫יכֶ֥ם כׇּל־סְבִיבָ֑יו יֹבִ֥ילוּ שַׁ֝֗י לַמּוֹרָֽא׃",
+      "יִ֭בְצֹר ר֣וּחַ נְגִידִ֑ים נ֝וֹרָ֗א לְמַלְכֵי־אָֽרֶץ׃ {פ}"
+    ],
+    "transliteration": "Lamnatsêach binguinót, mizmor leassaf shir Nodá bihudá Elohim, beyisrael gadol shemo Vaihi veshalem suco, umeonato vetsión Sháma shibar rish’fê cáshet, maguen vechéref umilchamá sêla Naor ata, adir meharerê táref Eshtolelu abirê lev namu shenatam, velo matseu chol anshê cháyil iedehem Migaaratechá Elohê Iaacov, nirdam veréchev vassus Ata, nôra áta, umi iaamod lefanêcha meaz apêcha Mishamáyim hishmáta din, érets iarea veshacáta Becum lamishpat Elohim, lehoshia col anvê érets sêla Ki chamat adam todêca, sheerit chemot tachgor Nidru veshalemú lA-do-nai Elohechém, col sevivav iovílu shai lamorá Yiv’tsor rúach neguidim, norá lemalchê árets"
+  },
+  "translations": {
+    "es": "Para el Director del Coro, con música instrumental, un salmo por [el Levita] Asaf, una canción: Hashem es conocido en Iehudá, Su Nombre es grande en Israel. Su Tabernáculo estuvo en Shalém, y Su lugar de morada en Tzión. Allí quebró las flechas voladoras del arco, el escudo, la espada y la batalla, por siempre. Tú eres iluminación, más poderoso que las montañas de presa. Los de corazón recio perdieron el sentido, durmieron su sueño, y todos los guerreros fueron incapaces de hallar sus manos. De Tu grito, Hashem de Iaacov, se durmieron jinete y corcel. Tú, Tú eres temible, )quién puede enfrentarte, una vez que Te enojas? Desde el cielo dejaste oír el veredicto; la tierra temió y estuvo quieta, cuando Hashem Se alzó para juicio, para salvar a todos los humildes de la tierra para siempre. El enfado del hombre nos hará agradecerte; Tú contendrás el residuo de la cólera. Haced votos a A-do-nai su Hashem y saldadlos; todos los que Lo rodean traerán tributo al Imponente. El segará el espíritu de los nobles; es imponente a los reyes de la tierra.",
+    "en": "{1} For the leader; with instrumental music.A psalm of Asaph, a song.\n{2} God is known in Judah,God’s name is great in Israel;\n{3} Salem became an abode;Zion, the divine den.\n{4} There [God] broke the fiery arrows of the bow,the shield and the sword of war.    Selah.\n{5} You were resplendent,glorious, on the mountains of prey.\n{6} The stout-hearted were despoiled;they were in a stupor;the bravest of soldiers could not lift a hand.\n{7} At Your blast, O God of Jacob,horse and chariot lay stunned.\n{8} O You! You are awesome!Who can withstand Youwhen You are enraged?\n{9} In heaven You pronounced sentence;the earth was numbed with fright\n{10} as God rose to execute judgment,to deliver all the lowly of the earth.    Selah.\n{11} aMeaning of verse uncertain. Even the fiercest among humans shall acknowledge You,when You gird on the last bit of fury.\n{12} Make vows and pay them to the ETERNAL your God;those all around shall bring tribute to the Awesome One—ball around … Awesome One Meaning of Heb. uncertain.\n{13} who curbs the spirit of princes,inspires awe in the kings of the earth.",
+    "fr": "{1} Au maître-chantre. Psaume d'Asaph; cantique avec instruments à cordes. Dieu est connu en Juda, son nom est grand en Israël.\n{2} Son tabernacle est en Salem, et son domicile en Sion.\n{3} C'est là qu'il a brisé les foudres de l'arc, le bouclier, l'épée et la bataille. (Sélah.)\n{4} Tu es brillant et magnifique, plus que les montagnes des ravisseurs.\n{5} Ils ont été dépouillés, les hommes au cœur fort; ils ont dormi leur sommeil, et tous ces hommes vaillants n'ont plus trouvé leurs mains.\n{6} A ta menace, ô Dieu de Jacob, chars et chevaux ont été frappés d'assoupissement.\n{7} Tu es redoutable, toi! Et qui peut subsister devant toi, dès que paraît ta colère?\n{8} Lorsque des cieux tu fais entendre ton jugement, la terre est effrayée et se tient en repos;\n{9} Quand tu te lèves, ô Dieu, pour juger, pour délivrer tous les affligés de la terre. (Sélah.)\n{10} Certes, la fureur de l'homme tourne à ta louange, quand tu te revêts de tout ton courroux.\n{11} Faites des vœux, acquittez-les à l'Éternel votre Dieu; que tous ceux qui l'environnent, apportent des dons au Redoutable.\n{12} Il abat l'orgueil des princes; il est redoutable aux rois de la terre.",
+    "pt": "{1} Conhecido é Deus em Judá; grande é o seu nome em Israel.\n{2} E em Salém está o seu tabernáculo, e a sua morada em Sião.\n{3} Ali quebrou as flechas do arco; o escudo, e a espada, e a guerra. (Selá.)\n{4} Tu és mais ilustre e glorioso do que os montes de caça.\n{5} Os que são ousados de coração são despojados; dormiram o seu sono; e nenhum dos homens de força achou as próprias mãos.\n{6} À tua repreensão, ó Deus de Jacó, carros e cavalos são lançados num sono profundo.\n{7} Tu, tu és temível; e quem subsistirá à tua vista, uma vez que te irares?\n{8} Desde os céus fizeste ouvir o teu juízo; a terra tremeu e se aquietou,\n{9} Quando Deus se levantou para fazer juízo, para livrar a todos os mansos da terra. (Selá.)\n{10} Certamente a cólera do homem redundará em teu louvor; o restante da cólera tu o restringirás.\n{11} Fazei votos, e pagai ao Senhor vosso Deus; tragam presentes, os que estão em redor dele, àquele que é temível.\n{12} Ele ceifará o espírito dos príncipes; é tremendo para com os reis da terra."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "chapter": 8,
+  "metadata": {
+    "title_he": "תְּהִלִּים ח",
+    "title_en": "Psalm 8",
+    "title_es": "Salmo 8",
+    "title_fr": "Psaume 8",
+    "title_pt": "Salmo 8",
+    "verses_count": 10
+  },
+  "hebrew": {
+    "text": "{א} לַמְנַצֵּחַ עַל הַגִּתִּית מִזְמוֹר לְדָוִד:\n{ב} יְהוָה אֲדֹנֵינוּ מָה אַדִּיר שִׁמְךָ בְּכָל הָאָרֶץ אֲשֶׁר תְּנָה הוֹדְךָ עַל הַשָּׁמָיִם:\n{ג} מִפִּי עוֹלְלִים וְיֹנְקִים יִסַּדְתָּ עֹז לְמַעַן צוֹרְרֶיךָ לְהַשְׁבִּית אוֹיֵב וּמִתְנַקֵּם:\n{ד} כִּי אֶרְאֶה שָׁמֶיךָ מַעֲשֵׂי אֶצְבְּעֹתֶיךָ יָרֵחַ וְכוֹכָבִים אֲשֶׁר כּוֹנָנְתָּה:\n{ה} מָה אֱנוֹשׁ כִּי תִזְכְּרֶנּוּ וּבֶן אָדָם כִּי תִפְקְדֶנּוּ:\n{ו} וַתְּחַסְּרֵהוּ מְּעַט מֵאֱלֹהִים וְכָבוֹד וְהָדָר תְּעַטְּרֵהוּ:\n{ז} תַּמְשִׁילֵהוּ בְּמַעֲשֵׂי יָדֶיךָ כֹּל שַׁתָּה תַחַת רַגְלָיו:\n{ח} צֹנֶה וַאֲלָפִים כֻּלָּם וְגַם בַּהֲמוֹת שָׂדָי:\n{ט} צִפּוֹר שָׁמַיִם וּדְגֵי הַיָּם עֹבֵר אָרְחוֹת יַמִּים:\n{י} יְהוָה אֲדֹנֵינוּ מָה אַדִּיר שִׁמְךָ בְּכָל הָאָרֶץ:",
+    "verses": [
+      "לַמְנַצֵּ֥חַ עַֽל־הַגִּתִּ֗ית מִזְמ֥וֹר לְדָוִֽד׃",
+      "יְהֹוָ֤ה אֲדֹנֵ֗ינוּ מָה־אַדִּ֣יר שִׁ֭מְךָ בְּכׇל־הָאָ֑רֶץ אֲשֶׁ֥ר תְּנָ֥ה ה֝וֹדְךָ֗ עַל־הַשָּׁמָֽיִם׃",
+      "מִפִּ֤י עוֹלְלִ֨ים ׀ וְֽיֹנְקִים֮ יִסַּ֢דְתָּ֫ עֹ֥ז לְמַ֥עַן צוֹרְרֶ֑יךָ לְהַשְׁבִּ֥ית א֝וֹיֵ֗ב וּמִתְנַקֵּֽם׃",
+      "כִּֽי־אֶרְאֶ֣ה שָׁ֭מֶיךָ מַעֲשֵׂ֣ה אֶצְבְּעֹתֶ֑יךָ יָרֵ֥חַ וְ֝כוֹכָבִ֗ים אֲשֶׁ֣ר כּוֹנָֽנְתָּה׃",
+      "מָה־אֱנ֥וֹשׁ כִּֽי־תִזְכְּרֶ֑נּוּ וּבֶן־אָ֝דָ֗ם כִּ֣י תִפְקְדֶֽנּוּ׃",
+      "וַתְּחַסְּרֵ֣הוּ מְּ֭עַט מֵאֱלֹהִ֑ים וְכָב֖וֹד וְהָדָ֣ר תְּעַטְּרֵֽהוּ׃",
+      "תַּ֭מְשִׁילֵהוּ בְּמַעֲשֵׂ֣י יָדֶ֑יךָ כֹּ֝֗ל שַׁ֣תָּה תַֽחַת־רַגְלָֽיו׃",
+      "צֹנֶ֣ה וַאֲלָפִ֣ים כֻּלָּ֑ם וְ֝גַ֗ם בַּהֲמ֥וֹת שָׂדָֽי׃",
+      "צִפּ֣וֹר שָׁ֭מַיִם וּדְגֵ֣י הַיָּ֑ם עֹ֝בֵ֗ר אׇרְח֥וֹת יַמִּֽים׃",
+      "יְהֹוָ֥ה אֲדֹנֵ֑ינוּ מָה־אַדִּ֥יר שִׁ֝מְךָ֗ בְּכׇל־הָאָֽרֶץ׃ {פ}"
+    ],
+    "transliteration": "Lamnatsêach al haguitit mizmor ledavid A-do-nai Adonênu, ma adir shimchá bechol haárets, asher tena hodechá al hashamáyim Mipi olelim veionekim yissadta oz, lemaan tsorerêcha, lehashbit oiev umitnakem Ki er’e shamêcha maasse ets’beotêcha, iarêach vechochavim asher conanta Ma enósh ki tizkerênu, uven adam ki tifkedenu Vatechasserêhu meat meelohim, vechavod vehadar teaterêhu Tamshilêhu bemaassê iadêcha, col sháta tachat raglav Tsone vaalafim culam, vegam bahamot sadai Tsipor shamáyim udeguê haiam, over orchót iamim A-do-nai Adonênu, ma adir shimchá bechol haárets"
+  },
+  "translations": {
+    "es": "Para el Director del Coro, sobre el [instrumento musical] guitít, un Salmo por David: A-do-nai, nuestro Amo, ¡cuán poderoso es Tu Nombre en toda la tierra, Tú que has establecido Tu majestad sobre los cielos! De la boca de criaturas y lactantes Tú has cimentado fortaleza, para oponer a Tus enemigos, para poner fin al adversario y al vengador. Cuando contemplo Tus cielos, la obra de Tus dedos, la luna y las estrellas que Tú has fijado, ¡qué es el hombre para que Tú lo recuerdes, el hijo del hombre para que Tú lo tengas en cuenta! Sin embargo, Tú lo has hecho apenas un poco por debajo de los seres supremos, y lo has coronado con gloria y esplendor; le has dado dominio sobre la obra de Tus manos, has puesto todo bajo sus pies; el ganado bovino y el ovino, todos, y también las bestias del campo; los pájaros del cielo y los peces del mar, todo cuanto pasa por las sendas del mar. A-do-nai nuestro Amo, ¡cuán poderoso es Tu Nombre en toda la tierra!",
+    "en": "{1} For the leader; on the gittith.aFor the leader; on the gittith Meaning of Heb. uncertain. A psalm of David.\n{2} O ETERNAL One, our Sovereign,how majestic is Your name throughout the earth—You who have covered the heavens with Your splendor!bYou who have covered the heavens with Your splendor Meaning of Heb. uncertain; or “You whose splendor is celebrated all over the heavens!”\n{3} cMeaning of verse uncertain. From the mouths of infants and sucklingsYou have founded strength on account of Your foes,to put an end to enemy and avenger.\n{4} When I behold Your heavens, the work of Your fingers,the moon and stars that You set in place,\n{5} what are human beings that You have been mindful of them,mortals that You have taken note of them,\n{6} that You have made them little less than divine,ddivine Or “the angels.” and adorned them with glory and majesty?\n{7} You have made them master over Your handiwork,laying the world at their feet—\n{8} sheep and oxen, all of them,and wild beasts, too;\n{9} the birds of the heavens, the fish of the sea,whatever travels the paths of the seas.\n{10} O ETERNAL One, our Sovereign, how majestic is Your name throughout the earth!",
+    "fr": "{1} Au maître-chantre. Psaume de David, sur Guitthith. Éternel, notre Seigneur, que ton nom est magnifique sur toute la terre! Tu as établi ta majesté au-dessus des cieux.\n{2} De la bouche des petits enfants et des nourrissons, tu tires ta louange, à cause de tes adversaires, pour réduire au silence l'ennemi et le rebelle.\n{3} Quand je regarde tes cieux, l'ouvrage de tes doigts, la lune et les étoiles que tu as formées,\n{4} Je dis: Qu'est-ce que l'homme, que tu te souviennes de lui? et le fils de l'homme, que tu le visites?\n{5} Et tu l'as fait un peu inférieur aux messagers; tu l'as couronné de gloire et d'honneur.\n{6} Tu lui as donné l'empire sur les ouvrages de tes mains; tu as mis toutes choses sous ses pieds;\n{7} Les brebis et les bœufs, tous ensemble, et même les bêtes des champs;\n{8} Les oiseaux des cieux et les poissons de la mer, tout ce qui parcourt les sentiers des mers.\n{9} Éternel, notre Seigneur, que ton nom est magnifique sur toute la terre!",
+    "pt": "{1} Ó Senhor, Senhor nosso, quão admirável é o teu nome em toda a terra, pois puseste a tua glória sobre os céus!\n{2} Tu ordenaste força da boca das crianças e dos que mamam, por causa dos teus inimigos, para fazer calar ao inimigo e ao vingador.\n{3} Quando vejo os teus céus, obra dos teus dedos, a lua e as estrelas que preparaste;\n{4} Que é o homem mortal para que te lembres dele? e o filho do homem, para que o visites?\n{5} Pois pouco menor o fizeste do que os anjos, e de glória e de honra o coroaste.\n{6} Fazes com que ele tenha domínio sobre as obras das tuas mãos; tudo puseste debaixo de seus pés:\n{7} Todas as ovelhas e bois, assim como os animais do campo,\n{8} As aves dos céus, e os peixes do mar, e tudo o que passa pelas veredas dos mares.\n{9} Ó Senhor, Senhor nosso, quão admirável é o teu nome sobre toda a terra!"
+  }
+}

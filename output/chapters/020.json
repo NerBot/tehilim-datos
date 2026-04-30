@@ -1,0 +1,33 @@
+{
+  "chapter": 20,
+  "metadata": {
+    "title_he": "תְּהִלִּים כ",
+    "title_en": "Psalm 20",
+    "title_es": "Salmo 20",
+    "title_fr": "Psaume 20",
+    "title_pt": "Salmo 20",
+    "verses_count": 10
+  },
+  "hebrew": {
+    "text": "{א} לַמְנַצֵּחַ מִזְמוֹר לְדָוִד:\n{ב} יַעַנְךָ יְהוָה בְּיוֹם צָרָה יְשַׂגֶּבְךָ שֵׁם אֱלֹהֵי יַעֲקֹב:\n{ג} יִשְׁלַח עֶזְרְךָ מִקֹּדֶשׁ וּמִצִּיּוֹן יִסְעָדֶךָּ:\n{ד} יִזְכֹּר כָּל מִנְחֹתֶךָ וְעוֹלָתְךָ יְדַשְּׁנֶה סֶלָה:\n{ה} יִתֶּן לְךָ כִלְבָבֶךָ וְכָל עֲצָתְךָ יְמַלֵּא:\n{ו} נְרַנְּנָה בִּישׁוּעָתֶךָ וּבְשֵׁם אֱלֹהֵינוּ נִדְגֹּל יְמַלֵּא יְהוָה כָּל מִשְׁאֲלוֹתֶיךָ:\n{ז} עַתָּה יָדַעְתִּי כִּי הוֹשִׁיעַ יְהוָה מְשִׁיחוֹ יַעֲנֵהוּ מִשְּׁמֵי קָדְשׁוֹ בִּגְבֻרוֹת יֵשַׁע יְמִינוֹ:\n{ח} אֵלֶּה בָרֶכֶב וְאֵלֶּה בַסּוּסִים וַאֲנַחְנוּ בְּשֵׁם יְהוָה אֱלֹהֵינוּ נַזְכִּיר:\n{ט} הֵמָּה כָּרְעוּ וְנָפָלוּ וַאֲנַחְנוּ קַּמְנוּ וַנִּתְעוֹדָד:\n{י} יְהוָה הוֹשִׁיעָה הַמֶּלֶךְ יַעֲנֵנוּ בְיוֹם קָרְאֵנוּ:",
+    "verses": [
+      "לַמְנַצֵּ֗חַ מִזְמ֥וֹר לְדָוִֽד׃",
+      "יַֽעַנְךָ֣ יְ֭הֹוָה בְּי֣וֹם צָרָ֑ה יְ֝שַׂגֶּבְךָ֗ שֵׁ֤ם ׀ אֱלֹהֵ֬י יַעֲקֹֽב׃",
+      "יִשְׁלַֽח־עֶזְרְךָ֥ מִקֹּ֑דֶשׁ וּ֝מִצִּיּ֗וֹן יִסְעָדֶֽךָּ׃",
+      "יִזְכֹּ֥ר כׇּל־מִנְחֹתֶ֑ךָ וְעוֹלָתְךָ֖ יְדַשְּׁנֶ֣ה סֶֽלָה׃",
+      "יִֽתֶּן־לְךָ֥ כִלְבָבֶ֑ךָ וְֽכׇל־עֲצָתְךָ֥ יְמַלֵּֽא׃",
+      "נְרַנְּנָ֤ה ׀ בִּ֘ישׁ֤וּעָתֶ֗ךָ וּבְשֵֽׁם־אֱלֹהֵ֥ינוּ נִדְגֹּ֑ל יְמַלֵּ֥א יְ֝הֹוָ֗ה כׇּל־מִשְׁאֲלוֹתֶֽיךָ׃",
+      "עַתָּ֤ה יָדַ֗עְתִּי כִּ֤י הוֹשִׁ֥יעַ ׀ יְהֹוָ֗ה מְשִׁ֫יח֥וֹ יַ֭עֲנֵהוּ מִשְּׁמֵ֣י קׇדְשׁ֑וֹ בִּ֝גְבֻר֗וֹת יֵ֣שַׁע יְמִינֽוֹ׃",
+      "אֵ֣לֶּה בָ֭רֶכֶב וְאֵ֣לֶּה בַסּוּסִ֑ים וַאֲנַ֓חְנוּ ׀ בְּשֵׁם־יְהֹוָ֖ה אֱלֹהֵ֣ינוּ נַזְכִּֽיר׃",
+      "הֵ֭מָּה כָּרְע֣וּ וְנָפָ֑לוּ וַאֲנַ֥חְנוּ קַּ֝֗מְנוּ וַנִּתְעוֹדָֽד׃",
+      "יְהֹוָ֥ה הוֹשִׁ֑יעָה הַ֝מֶּ֗לֶךְ יַעֲנֵ֥נוּ בְיוֹם־קׇרְאֵֽנוּ׃ {פ}"
+    ],
+    "transliteration": "Lamnatsêach mizmor ledavid Iaanchá A-do-nai beiom tsara, iessaguevchá shem Elohê Iaacov Yishlach ezrechá micódesh, umitsión yis’adêca Yizcor col minchotêcha, veolatechá iedashene sêla Yiten lecha chilvavêcha, vechol atsatechá iemalê Neranena bishuatêcha, uvshem Elohênu nidgol, iemale A-do-nai col mish’alotêcha Ata iadáti, ki hoshía A-do-nai meshichó, iaanêhu mishemê codsho, bigvurot iêsha iemino Ele varéchev veele vassussim, vaanáchnu beshem A-do-nai Elohênu nazkir Hêma careu venafálu, vaanáchnu camnu vanit’odad A-do-nai hoshía, hamélech iaanênu veiom cor’ênu"
+  },
+  "translations": {
+    "es": "Para el Director del Coro; un Salmo por David: Que A-do-nai te responda en el día de aflicción; que el Nombre del Hashem de Iaacov te fortalezca.Que El envíe tu ayuda desde el Santuario, y desde Tzión te sostenga. Que El recuerde todas tus ofrendas, y que siempre acepte favorablemente tus sacrificios. Que El te otorgue lo que tu corazón desea, y cumpla todas tus sugerencias. Nos deleitaremos en tu salvación, y en el nombre de nuestro Hashem alzaremos nuestros estandartes; que A-do-nai cumpla todos tus deseos. Ahora sé que A-do-nai ha salvado a Su ungido, respondiéndole desde Sus santos cielos con la poderosa fuerza salvadora de Su diestra. Algunos [confían] en carrozas y algunos en caballos, pero nosotros [confiamos en el] invocamos el Nombre de A-do-nai nuestro Hashem. Ellos se doblan y caen, pero nosotros nos levantamos y nos mantenemos firmemente erguidos. A-do-nai sálvanos; que el Rey nos responda en el día en que clamamos.",
+    "en": "{1} For the leader. A psalm of David.\n{2} May Hashem answer you in time of trouble,the name of Jacob’s God keep you safe—\n{3} sending you help from the sanctuary,and sustaining you from Zion.\n{4} May [God] receive the tokensareceive the tokens Cf. ʼazkarah, “token portion” of grain offering; Lev. 2.2, 9, 16, etc. of all your grain offerings,and approvebapprove Meaning of Heb. uncertain. your burnt offerings.    Selah.\n{5} May your desire be granted,your every plan fulfilled.\n{6} May we shout for joy in your victory,arrayed by standards in the name of our God.May Hashem fulfill your every wish.\n{7} Now I know that Hashem will give victory to our anointed one,will answer him from the heavenly sanctuarywith the mighty victories of God’s right arm.\n{8} They [call] on chariots, they [call] on horses,but we call on the name of the ETERNAL our God.\n{9} They collapse and lie fallen,but we rally and gather strength.\n{10} O ETERNAL One, grant victory to the king;may [God] answer us when we call.cO ETERNAL ONE, grant victory to the king; / may [God] answer us when we call Or “O ETERNAL ONE, grant victory! / May the King answer us when we call,” depicting Hashem as the figure who leads the (divine) army into battle.",
+    "fr": "{1} Au maître-chantre. Psaume de David. Que l'Éternel te réponde au jour de la détresse; que le nom du Dieu de Jacob te mette en une haute retraite!\n{2} Qu'il t'envoie son secours du saint lieu, et qu'il te soutienne de Sion!\n{3} Qu'il se souvienne de toutes tes offrandes et qu'il ait pour agréable ton holocauste! Sélah (pause).\n{4} Qu'il t'accorde le désir de ton cœur, et qu'il accomplisse tous tes desseins!\n{5} Nous triompherons de ta délivrance, et nous élèverons l'étendard au nom de notre Dieu; l'Éternel accomplira toutes tes demandes.\n{6} Déjà je sais que l'Éternel a délivré son Oint; il lui répondra des cieux de sa sainteté, par le secours puissant de sa droite.\n{7} Les uns se vantent de leurs chars, et les autres de leurs chevaux; mais nous, du nom de l'Éternel, notre Dieu.\n{8} Ils ont plié et sont tombés, mais nous nous sommes relevés et affermis.\n{9} Éternel, sauve le roi! Exauce-nous au jour où nous t'invoquons!",
+    "pt": "{1} O SENHOR te ouça no dia da angústia, o nome do Deus de Jacó te proteja.\n{2} Envie-te socorro desde o seu santuário, e te sustenha desde Sião.\n{3} Lembre-se de todas as tuas ofertas, e aceite os teus holocaustos. (Selá.)\n{4} Conceda-te conforme ao teu coração, e cumpra todo o teu plano.\n{5} Nós nos alegraremos pela tua salvação, e em nome do nosso Deus arvoraremos pendões; cumpra o Senhor todas as tuas petições.\n{6} Agora sei que o Senhor salva o seu ungido; ele o ouvirá desde o seu santo céu, com a força salvadora da sua mão direita.\n{7} Uns confiam em carros e outros em cavalos, mas nós faremos menção do nome do Senhor nosso Deus.\n{8} Uns encurvam-se e caem, mas nós nos levantamos e estamos de pé.\n{9} Salva-nos, Senhor; ouça-nos o rei quando clamarmos."
+  }
+}
