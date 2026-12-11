@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>Tehilim Online | Salmos con estudio diario</title>
+    <meta name="description" content="Estudio completo de los Salmos (Tehilim) con texto hebreo cantilado, fonética, traducción, explicación y enseñanzas de los sabios. Calendario hebreo real.">
+    <meta property="og:title" content="Tehilim Online | Salmos con estudio">
+    <meta property="og:description" content="Los 150 Salmos con hebreo, fonética, español y enseñanzas de los sabios.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nerbot.net/tehilim-online">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#000000">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+        :root {
+            --nb-gold: #d4af37;
+            --nb-gold-dim: #8e7323;
+            --nb-bg: #000000;
+            --nb-card: #1a1a1a;
+            --nb-border: #333333;
+            --nb-text: #e0e0e0;
+            --nb-btn-bg: #252525;
+            --nb-accent: #00e5ff;
+        }
+        body { margin: 0; background: var(--nb-bg); color: var(--nb-text); font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; overflow-x: hidden; }
+        .nb-progress { position: fixed; top: 0; left: 0; width: 100%; height: 4px; background: #111; z-index: 10000; }
+        #nb-bar { height: 100%; background: var(--nb-gold); width: 0%; transition: width 0.3s; }
+        #favorites-toggle {
+            position: fixed; top: 15px; left: 15px; z-index: 9999;
+            background: var(--nb-gold); border: none; width: 48px; height: 48px;
+            border-radius: 50%; box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+            display: flex; align-items: center; justify-content: center; cursor: pointer;
+            font-size: 20px; color: #000; transition: transform 0.2s;
+        }
+        #favorites-toggle:active { transform: scale(0.96); }
+        #favorites-panel {
+            position: fixed; top: 0; left: 0; width: 280px; height: 100vh;
+            background: #0a0a0a; border-right: 1px solid var(--nb-gold);
+            z-index: 10002; transform: translateX(-100%);
+            transition: transform 0.3s ease; overflow-y: auto; padding: 20px;
+        }
+        #favorites-panel.open { transform: translateX(0); }
+        #overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 10001; display: none; }
+        #overlay.show { display: block; }
+        .nb-tehilim-container { max-width: 800px; margin: 0 auto; padding: 12px; position: relative; }
+        .nb-header-box {
+            border: 2px solid var(--nb-gold);
+            border-radius: 12px;
+            padding: 12px 16px;
+            text-align: center;
+            margin: 60px 0 16px 0;
+            background: #0a0a0a;
+        }
+        .nb-header-box h2 { color: var(--nb-gold); margin: 0; font-size: 1.3rem; letter-spacing: 1px; }
+        .nb-hebrew-date { font-size: 0.8rem; color: #aaa; margin-top: 6px; border-top: 1px solid var(--nb-border); padding-top: 6px; }
+        .nb-segula { color: #fff; font-style: italic; margin-top: 8px; font-size: 0.85rem; border-top: 1px solid var(--nb-border); padding-top: 8px; display: none; }
+        .mode-selector { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 16px 0; }
+        .mode-btn {
+            background: var(--nb-btn-bg); border: 1px solid var(--nb-border); color: #aaa;
+            padding: 8px 12px; border-radius: 40px; font-size: 0.8rem; font-weight: 500;
+            cursor: pointer; transition: 0.2s; flex: 1 0 auto; text-align: center;
+        }
+        .mode-btn.active { background: var(--nb-gold); color: #000; border-color: var(--nb-gold); }
+        .selector-group { display: flex; gap: 10px; margin: 15px 0; align-items: center; flex-wrap: wrap; }
+        .chapter-select, .segula-select {
+            flex: 2; background: #111; border: 1px solid var(--nb-border); color: var(--nb-text);
+            padding: 12px 10px; border-radius: 12px; font-size: 0.9rem; line-height: normal; height: auto; min-height: 48px;
+        }
+        .btn-go { background: var(--nb-gold-dim); border: none; color: #000; padding: 12px 18px; border-radius: 40px; cursor: pointer; font-weight: bold; font-size: 0.85rem; white-space: nowrap; }
+        .btn-save-fav {
+            background: #111; border: 1px solid var(--nb-border); color: var(--nb-gold);
+            padding: 0 20px; border-radius: 40px; height: 48px; font-weight: bold; cursor: pointer;
+            transition: 0.2s;
+        }
+        .btn-save-fav:active { transform: scale(0.96); }
+        .nb-accordion { background: var(--nb-card); border: 1px solid var(--nb-border); border-radius: 16px; margin-bottom: 12px; overflow: hidden; }
+        .nb-acc-header {
+            background: #252525; padding: 14px; cursor: pointer; display: flex; justify-content: center;
+            align-items: center; font-weight: bold; color: var(--nb-gold); user-select: none; position: relative; font-size: 1rem;
+        }
+        .nb-icon-state { position: absolute; right: 16px; font-size: 0.8rem; opacity: 0.7; }
+        .nb-acc-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; padding: 0 16px; }
+        .nb-acc-active .nb-acc-content { max-height: 12000px; padding: 16px; border-top: 1px solid var(--nb-border); }
+        .vs-row { padding: 14px 0; border-bottom: 1px solid #151515; }
+        .vs-row:last-child { border-bottom: 0; }
+        .vs-heb {
+            direction: rtl; text-align: right;
+            font-family: 'SBL Hebrew', 'David', 'Arial', serif;
+            font-size: 1.6em; color: #fff; line-height: 1.9;
+        }
+        .vs-heb .nb-num { color: var(--nb-gold-dim); font-size: 0.55em; border: 1px solid var(--nb-gold-dim); padding: 2px 6px; border-radius: 4px; margin-left: 10px; display: inline-block; font-family: system-ui, sans-serif; }
+        .vs-fon { font-style: italic; color: #bbb; font-size: 1em; line-height: 1.7; margin-top: 8px; direction: ltr; text-align: left; }
+        .vs-esp { color: var(--nb-text); font-size: 1.02em; line-height: 1.7; margin-top: 6px; direction: ltr; text-align: left; }
+        .text-perla { font-size: 0.95rem; line-height: 1.5; color: #ccc; }
+        .nb-exp-box, .nb-perla-box { background: #0a0a0a; border-left: 4px solid var(--nb-gold); padding: 14px; margin: 20px 0; border-radius: 0 16px 16px 0; }
+        .nb-exp-title, .nb-perla-title { color: var(--nb-gold); font-weight: bold; margin-bottom: 6px; display: block; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 1px; }
+        .text-exp { font-size: 0.9rem; line-height: 1.5; color: #ccc; }
+        .nb-nav-bar { display: flex; justify-content: center; gap: 12px; margin: 20px 0; }
+        .nb-btn-nav { flex: 1; padding: 12px; border-radius: 40px; font-size: 0.85rem; font-weight: 600; text-align: center; cursor: pointer; border: 1px solid var(--nb-gold-dim); background: transparent; color: var(--nb-gold); }
+        .nb-btn-next { background: var(--nb-gold); color: #000; border: none; }
+        .nb-stats-simple {
+            background: linear-gradient(135deg, #0a0a0a 0%, #050505 100%);
+            border: 1px solid var(--nb-gold-dim);
+            border-radius: 20px;
+            padding: 15px;
+            margin: 20px 0;
+            display: flex;
+            justify-content: space-around;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .stat-simple-item { flex: 1; background: rgba(255,255,255,0.03); border-radius: 16px; padding: 12px; text-align: center; min-width: 140px; }
+        .stat-simple-number { font-size: 1.8rem; font-weight: bold; color: var(--nb-accent); line-height: 1.2; }
+        .stat-simple-label { font-size: 0.7rem; color: #aaa; text-transform: uppercase; letter-spacing: 1px; margin-top: 5px; }
+        .progress-unique {
+            text-align: center;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            padding: 10px;
+            background: rgba(0,0,0,0.3);
+            border-radius: 40px;
+            font-size: 0.9rem;
+        }
+        .completion-badge {
+            display: inline-block;
+            background: #d4af37;
+            color: #000;
+            font-weight: bold;
+            padding: 5px 12px;
+            border-radius: 40px;
+            margin-top: 8px;
+            font-size: 0.8rem;
+        }
+        .nb-footer { text-align: center; margin-top: 30px; padding-bottom: 20px; }
+        .nb-link-canal { color: var(--nb-gold); text-decoration: none; font-size: 0.8rem; border: 1px solid rgba(212,175,55,0.3); padding: 8px 16px; border-radius: 40px; display: inline-block; }
+        .loading { text-align: center; padding: 40px; color: var(--nb-gold); }
+        @media (max-width: 550px) {
+            .vs-heb { font-size: 1.4em; }
+            .vs-fon, .vs-esp { font-size: 0.95em; }
+            .stat-simple-number { font-size: 1.3rem; }
+        }
+        mark.nb-hl { background-color: rgba(212, 175, 55, 0.45); color: #fff; border-radius: 3px; padding: 0 2px; }
+        #hl-btn { position: absolute; display: none; background: #fff; color: #000; padding: 8px 16px; border-radius: 30px; font-weight: bold; z-index: 10005; border: 2px solid var(--nb-gold); cursor: pointer; font-size: 0.8rem; }
+        .btn-icon-share { display: inline-flex; align-items: center; justify-content: center; background: #252525; border: 1px solid var(--nb-gold-dim); border-radius: 50%; width: 36px; height: 36px; cursor: pointer; }
+        .btn-icon-share svg { fill: var(--nb-gold); width: 20px; height: 20px; }
+        .nb-share-wrapper { display: flex; justify-content: flex-end; margin-top: 12px; }
+    </style>
+</head>
+<body>
+<div class="nb-progress"><div id="nb-bar"></div></div>
+<button id="favorites-toggle">★</button>
+<button id="hl-btn">RESALTAR</button>
+<div id="overlay" onclick="closeFavorites()"></div>
+<div id="favorites-panel">
+    <h3 style="color:var(--nb-gold); margin-bottom:15px;">⭐ Guardados</h3>
+    <div id="favorites-list"></div>
+    <button class="btn-go" style="width:100%; margin-top:20px;" onclick="closeFavorites()">Cerrar</button>
+</div>
+<div class="nb-tehilim-container" id="app">
+    <div class="nb-header-box">
+        <h2 id="psalm-title">Cargando...</h2>
+        <div id="hebrew-date" class="nb-hebrew-date"></div>
+        <div id="segula-display" class="nb-segula"></div>
+    </div>
+
+    <div class="mode-selector">
+        <button class="mode-btn" data-mode="number">📖 Por Capítulo</button>
+        <button class="mode-btn" data-mode="calendar">🌞 Salmo del Día</button>
+        <button class="mode-btn" data-mode="segula">✨ Por Segulá</button>
+    </div>
+
+    <div id="number-controls" class="selector-group">
+        <select id="chapter-select" class="chapter-select"></select>
+        <button id="btn-go-number" class="btn-go">IR</button>
+        <button id="btn-save-fav" class="btn-save-fav">⭐ Guardar</button>
+    </div>
+
+    <div id="segula-controls" style="display: none;" class="selector-group">
+        <select id="segula-select" class="segula-select"><option>Cargando segulot...</option></select>
+        <button id="btn-go-segula" class="btn-go">Ir</button>
+    </div>
+
+    <div class="nb-nav-bar">
+        <button id="btn-prev" class="nb-btn-nav nb-btn-prev">❮ Anterior</button>
+        <button id="btn-next" class="nb-btn-nav nb-btn-next">Siguiente ❯</button>
+    </div>
+
+    <div id="psalm-content">
+        <div class="loading">Cargando salmo...</div>
+    </div>
+
+    <!-- ESTADÍSTICAS PERSONALES (semana y mes) + PROGRESO DE CAPÍTULOS ÚNICOS -->
+    <div class="nb-stats-simple">
+        <div class="stat-simple-item">
+            <div class="stat-simple-number" id="stat-semana">0</div>
+            <div class="stat-simple-label">📖 Tus salmos esta semana</div>
+        </div>
+        <div class="stat-simple-item">
+            <div class="stat-simple-number" id="stat-mes">0</div>
+            <div class="stat-simple-label">📅 Tus salmos este mes</div>
+        </div>
+    </div>
+
+    <!-- Progreso de capítulos únicos y logro -->
+    <div id="progress-unique-container" class="progress-unique">
+        <span id="unique-progress-text">📚 Capítulos únicos leídos: 0 / 150</span>
+        <div id="completion-message" style="display: none;" class="completion-badge">🏆 ¡Completaste todo el libro de Tehilim! 🏆</div>
+    </div>
+
+    <div class="nb-nav-bar nb-nav-bottom">
+        <button id="btn-prev-bottom" class="nb-btn-nav nb-btn-prev">❮ Anterior</button>
+        <button id="btn-next-bottom" class="nb-btn-nav nb-btn-next">Siguiente ❯</button>
+    </div>
+
+    <div class="nb-footer">
+        <a class="nb-link-canal" href="https://whatsapp.com/channel/0029VaALVDeDjiObgMlJVJ01" target="_blank">📲 Únete a NerBot</a>
+    </div>
+</div>
+
+<script>
+    // ---------- CONSTANTES ----------
+    const TEHILIM_JSON_URL = 'https://raw.githubusercontent.com/NerBot/tehilim-datos/refs/heads/vibe/tehilim-alineacion-verso-1e23e9/Tehilim%20-%20Unificado-v2.json';
+    const CACHE_KEY_SALMOS = 'nerbot_tehilim_data_v2';
+    const CACHE_KEY_SEGULOT = 'nerbot_segulot_map';
+    const CACHE_KEY_SEGULOT_TIME = 'nerbot_segulot_time';
+    const CACHE_EXPIRY_DAYS = 7;
+
+    let globalTehilimData = null;
+    let wordPressCache = new Map();
+    let segulaMap = null;
+    let currentChapter = 1;
+    let currentMode = 'calendar';
+    let dataLoadingPromise = null;
+    let loadSeq = 0;
+
+    let currentDayRange = { start: 1, end: 1, chapters: [1] };
+    let currentDate = new Date();
+    let currentHebrewDate = "";
+    let currentHebrewMonth = 1;
+    let currentHebrewYear = 5786;
+
+    // Variables para control de conteo por día y 12 horas
+    let firstVisitToday = null;
+    let hasCountedLanding = false;
+
+    // ---------- Helper fetch con timeout ----------
+    async function fetchWithTimeout(url, timeout = 5000) {
+        const controller = new AbortController();
+        const id = setTimeout(() => controller.abort(), timeout);
+        try {
+            const response = await fetch(url, { signal: controller.signal });
+            clearTimeout(id);
+            return response;
+        } catch (error) {
+            clearTimeout(id);
+            throw error;
+        }
+    }
+
+    // ---------- OBTENER FECHA HEBREA ACTUAL ----------
+    async function updateHebrewMonthAndYear() {
+        try {
+            const resp = await fetchWithTimeout(`https://www.hebcal.com/converter?cfg=json&gy=${currentDate.getFullYear()}&gm=${currentDate.getMonth()+1}&gd=${currentDate.getDate()}&g2h=1`, 4000);
+            const data = await resp.json();
+            currentHebrewYear = data.hy;
+            let hm = data.hm;
+            if (hm >= 7) currentHebrewMonth = hm - 6;
+            else currentHebrewMonth = hm + 6;
+            if (currentHebrewMonth < 1) currentHebrewMonth = 1;
+            if (currentHebrewMonth > 12) currentHebrewMonth = 12;
+            return { year: currentHebrewYear, month: currentHebrewMonth };
+        } catch(e) {
+            console.warn("Error obteniendo mes hebreo", e);
+            return { year: 5786, month: new Date().getMonth()+1 };
+        }
+    }
+
+    // ---------- ESTADÍSTICAS PERSONALES (semana y mes) ----------
+    function getWeekKey() {
+        const now = new Date();
+        const startOfYear = new Date(now.getFullYear(), 0, 1);
+        const dayOfYear = Math.floor((now - startOfYear) / (24 * 60 * 60 * 1000));
+        const firstSunday = new Date(now.getFullYear(), 0, 1);
+        while (firstSunday.getDay() !== 0) firstSunday.setDate(firstSunday.getDate() + 1);
+        const weekNumber = Math.ceil((dayOfYear + (firstSunday.getDay() === 0 ? 0 : 7 - firstSunday.getDay())) / 7);
+        return `${now.getFullYear()}-W${weekNumber}`;
+    }
+
+    async function getMonthKey() {
+        const heb = await updateHebrewMonthAndYear();
+        return `hebrew_${heb.year}_${heb.month}`;
+    }
+
+    async function initPersonalStats() {
+        const weekKey = getWeekKey();
+        if (!localStorage.getItem('stats_semana_key') || localStorage.getItem('stats_semana_key') !== weekKey) {
+            localStorage.setItem('stats_semana_key', weekKey);
+            localStorage.setItem('stats_salmos_semana', '0');
+        }
+        const monthKey = await getMonthKey();
+        if (!localStorage.getItem('stats_mes_key') || localStorage.getItem('stats_mes_key') !== monthKey) {
+            localStorage.setItem('stats_mes_key', monthKey);
+            localStorage.setItem('stats_salmos_mes', '0');
+        }
+        if (!localStorage.getItem('stats_salmos_total')) localStorage.setItem('stats_salmos_total', '0');
+        if (!localStorage.getItem('tehilim_unique_chapters')) {
+            localStorage.setItem('tehilim_unique_chapters', JSON.stringify([]));
+        }
+        updateUniqueProgressDisplay();
+    }
+
+    async function incrementPersonalCounters() {
+        const weekKey = getWeekKey();
+        const savedWeekKey = localStorage.getItem('stats_semana_key');
+        if (savedWeekKey !== weekKey) {
+            localStorage.setItem('stats_semana_key', weekKey);
+            localStorage.setItem('stats_salmos_semana', '1');
+        } else {
+            let semana = parseInt(localStorage.getItem('stats_salmos_semana')) || 0;
+            semana++;
+            localStorage.setItem('stats_salmos_semana', semana);
+        }
+        const monthKey = await getMonthKey();
+        const savedMonthKey = localStorage.getItem('stats_mes_key');
+        if (savedMonthKey !== monthKey) {
+            localStorage.setItem('stats_mes_key', monthKey);
+            localStorage.setItem('stats_salmos_mes', '1');
+        } else {
+            let mes = parseInt(localStorage.getItem('stats_salmos_mes')) || 0;
+            mes++;
+            localStorage.setItem('stats_salmos_mes', mes);
+        }
+        let total = parseInt(localStorage.getItem('stats_salmos_total')) || 0;
+        total++;
+        localStorage.setItem('stats_salmos_total', total);
+
+        updatePersonalStatsDisplay();
+        updateProgressBar();
+    }
+
+    async function updatePersonalStatsDisplay() {
+        const semana = parseInt(localStorage.getItem('stats_salmos_semana')) || 0;
+        const mes = parseInt(localStorage.getItem('stats_salmos_mes')) || 0;
+        document.getElementById('stat-semana').innerText = semana.toLocaleString();
+        document.getElementById('stat-mes').innerText = mes.toLocaleString();
+    }
+
+    function updateProgressBar() {
+        const total = parseInt(localStorage.getItem('stats_salmos_total')) || 0;
+        const percent = (total / 150) * 100;
+        document.getElementById('nb-bar').style.width = percent + '%';
+    }
+
+    // ---------- CAPÍTULOS ÚNICOS Y LOGRO ----------
+    function addUniqueChapter(chapter) {
+        let uniqueArr = JSON.parse(localStorage.getItem('tehilim_unique_chapters') || '[]');
+        if (!uniqueArr.includes(chapter)) {
+            uniqueArr.push(chapter);
+            localStorage.setItem('tehilim_unique_chapters', JSON.stringify(uniqueArr));
+        }
+        updateUniqueProgressDisplay();
+        if (uniqueArr.length === 150 && !localStorage.getItem('tehilim_completion_celebrated')) {
+            localStorage.setItem('tehilim_completion_celebrated', 'true');
+            showCompletionMessage();
+        }
+    }
+
+    function updateUniqueProgressDisplay() {
+        const uniqueArr = JSON.parse(localStorage.getItem('tehilim_unique_chapters') || '[]');
+        const count = uniqueArr.length;
+        const progressText = `📚 Capítulos únicos leídos: ${count} / 150`;
+        document.getElementById('unique-progress-text').innerText = progressText;
+        if (count === 150 && localStorage.getItem('tehilim_completion_celebrated') === 'true') {
+            document.getElementById('completion-message').style.display = 'inline-block';
+        } else {
+            document.getElementById('completion-message').style.display = 'none';
+        }
+    }
+
+    function showCompletionMessage() {
+        const msgDiv = document.getElementById('completion-message');
+        if (msgDiv) {
+            msgDiv.style.display = 'inline-block';
+            setTimeout(() => {
+                msgDiv.style.animation = 'pulse 0.5s';
+            }, 100);
+        }
+    }
+
+    // ---------- CONTADOR DE VISITAS ÚNICAS (estadística interna) ----------
+    async function trackUniqueVisit() {
+        const todayStr = new Date().toISOString().slice(0,10);
+        const visitKey = `visit_${todayStr}`;
+        if (!sessionStorage.getItem(visitKey)) {
+            sessionStorage.setItem(visitKey, '1');
+            let visits = parseInt(localStorage.getItem('total_visits_tehilim') || '0');
+            visits++;
+            localStorage.setItem('total_visits_tehilim', visits);
+        }
+    }
+
+    // ---------- CONTROL DE PRIMERA VISITA DEL DÍA Y CONTEO ----------
+    async function handleLandingCount() {
+        const now = Date.now();
+        const todayStr = new Date().toISOString().slice(0,10);
+        const storedFirstVisit = localStorage.getItem('first_visit_today');
+        const storedDate = localStorage.getItem('first_visit_date');
+
+        if (storedDate !== todayStr) {
+            localStorage.setItem('first_visit_date', todayStr);
+            localStorage.setItem('first_visit_today', now.toString());
+            firstVisitToday = now;
+            hasCountedLanding = false;
+            await incrementPersonalCounters();
+            return true;
+        } else {
+            firstVisitToday = parseInt(storedFirstVisit) || now;
+            const hoursSinceFirst = (now - firstVisitToday) / (1000 * 60 * 60);
+            if (hoursSinceFirst < 12) {
+                hasCountedLanding = false;
+                return false;
+            } else {
+                localStorage.setItem('first_visit_today', now.toString());
+                firstVisitToday = now;
+                await incrementPersonalCounters();
+                return true;
+            }
+        }
+    }
+
+    // ---------- REEMPLAZAR "D's" y "Dios" por "Hashem" ----------
+    function replaceHashem(text) {
+        if (!text) return '';
+        return text.replace(/D['’]s|Dios/gi, 'Hashem');
+    }
+
+    // ---------- UTILIDADES ----------
+    function toHebrewNumber(num) {
+        const units = ['', 'א', 'ב', 'ג', 'ד', 'ה', 'ו', 'ז', 'ח', 'ט'];
+        const tens = ['', 'י', 'כ', 'ל', 'מ', 'נ', 'ס', 'ע', 'פ', 'צ'];
+        const hundreds = ['', 'ק', 'ר', 'ש', 'ת'];
+        if (num === 15) return 'ט"ו';
+        if (num === 16) return 'ט"ז';
+        let str = '';
+        if (num >= 100) {
+            let h = Math.floor(num / 100);
+            str += hundreds[h];
+            num %= 100;
+        }
+        if (num >= 10) {
+            let t = Math.floor(num / 10);
+            if (t === 1 && num % 10 === 5) return str + 'ט"ו';
+            if (t === 1 && num % 10 === 6) return str + 'ט"ז';
+            str += tens[t];
+            num %= 10;
+        }
+        if (num > 0) str += units[num];
+        return str || 'א';
+    }
+
+    function verseLines(raw) {
+        return (raw || '').split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+    }
+
+    function escapeHtml(text) {
+        return String(text)
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;');
+    }
+
+    // Construye las filas versículo a versículo: hebreo + fonética + español
+    function buildVerseRows(item) {
+        const he = verseLines(item.hebreo);
+        const fo = verseLines(item.fonetica);
+        const es = verseLines(item.espanol);
+        let html = '';
+        he.forEach((line, i) => {
+            const m = line.match(/\{([^}]+)\}\s*/);
+            const num = m ? m[1] : String(i + 1);
+            const txt = m ? line.replace(m[0], '') : line;
+            const esTxt = (es[i] || '').replace(/^\d{1,3}[.)]\s*/, '');
+            html += '<div class="vs-row">';
+            html += `<div class="vs-heb"><span class="nb-num">${num}</span> ${escapeHtml(txt)}</div>`;
+            if (fo[i]) html += `<div class="vs-fon">${escapeHtml(fo[i])}</div>`;
+            if (esTxt) html += `<div class="vs-esp">${escapeHtml(esTxt)}</div>`;
+            html += '</div>';
+        });
+        if (!html) html = '<div class="loading">Texto no disponible.</div>';
+        return html;
+    }
+
+    // ---------- HEBCAL ----------
+    async function fetchDailyPsalmsForDate(date) {
+        const yyyy = date.getFullYear();
+        const mm = String(date.getMonth() + 1).padStart(2, '0');
+        const dd = String(date.getDate()).padStart(2, '0');
+        const url = `https://www.hebcal.com/hebcal?v=1&cfg=json&dps=on&start=${yyyy}-${mm}-${dd}&end=${yyyy}-${mm}-${dd}`;
+        try {
+            const resp = await fetchWithTimeout(url, 5000);
+            const data = await resp.json();
+            const learningItem = data.items.find(item => item.category === 'learning' && item.learning && item.learning.includes('Tehillim'));
+            let hebrewDate = "";
+            if (data.items && data.items.length > 0 && data.items[0].hebrew) hebrewDate = data.items[0].hebrew;
+            if (learningItem) {
+                const match = learningItem.learning.match(/Tehillim\s+(\d+)(?:-(\d+))?/);
+                if (match) {
+                    const start = parseInt(match[1]);
+                    const end = match[2] ? parseInt(match[2]) : start;
+                    const chapters = [];
+                    for (let i = start; i <= end; i++) chapters.push(i);
+                    return { start, end, chapters, hebrewDate };
+                }
+            }
+            return null;
+        } catch(e) {
+            console.warn("Hebcal falló, usando fallback", e);
+            return null;
+        }
+    }
+
+    function getFallbackPsalm(date) {
+        const start = new Date(date.getFullYear(), 0, 0);
+        const dayOfYear = Math.floor((date - start) / (1000 * 60 * 60 * 24));
+        let psalm = dayOfYear % 150;
+        if (psalm === 0) psalm = 150;
+        return { start: psalm, end: psalm, chapters: [psalm], hebrewDate: "" };
+    }
+
+    async function updateCurrentDayRange(date) {
+        let range = await fetchDailyPsalmsForDate(date);
+        if (!range) range = getFallbackPsalm(date);
+        currentDayRange = range;
+        currentDate = new Date(date);
+        currentHebrewDate = range.hebrewDate || "";
+        const dateElem = document.getElementById('hebrew-date');
+        if (dateElem) dateElem.innerText = currentHebrewDate;
+        return currentDayRange;
+    }
+
+    async function changeDay(delta) {
+        const newDate = new Date(currentDate);
+        newDate.setDate(currentDate.getDate() + delta);
+        await updateCurrentDayRange(newDate);
+        currentChapter = currentDayRange.chapters[0];
+        await loadPsalm(currentChapter, true);
+    }
+
+    // ---------- CARGA JSON PRINCIPAL ----------
+    async function ensureTehilimData() {
+        if (globalTehilimData) return;
+        if (dataLoadingPromise) return await dataLoadingPromise;
+        dataLoadingPromise = (async () => {
+            const cached = localStorage.getItem(CACHE_KEY_SALMOS);
+            if (cached) {
+                try {
+                    globalTehilimData = JSON.parse(cached);
+                    globalTehilimData = globalTehilimData.map(item => ({
+                        ...item,
+                        hebreo: item.hebreo,
+                        fonetica: replaceHashem(item.fonetica),
+                        espanol: replaceHashem(item.espanol)
+                    }));
+                    return;
+                } catch(e) {}
+            }
+            try {
+                const resp = await fetchWithTimeout(TEHILIM_JSON_URL, 8000);
+                globalTehilimData = await resp.json();
+                globalTehilimData = globalTehilimData.map(item => ({
+                    ...item,
+                    hebreo: item.hebreo,
+                    fonetica: replaceHashem(item.fonetica),
+                    espanol: replaceHashem(item.espanol)
+                }));
+                localStorage.setItem(CACHE_KEY_SALMOS, JSON.stringify(globalTehilimData));
+            } catch(e) {
+                console.error("Error cargando JSON principal", e);
+                throw new Error("No se pudo cargar el texto de los Salmos");
+            }
+        })();
+        await dataLoadingPromise;
+    }
+
+    // ---------- SISTEMA DE FAVORITOS ----------
+    function openFavorites() {
+        document.getElementById('favorites-panel').classList.add('open');
+        document.getElementById('overlay').classList.add('show');
+        renderFavs();
+    }
+    function closeFavorites() {
+        document.getElementById('favorites-panel').classList.remove('open');
+        document.getElementById('overlay').classList.remove('show');
+    }
+    document.getElementById('favorites-toggle').onclick = openFavorites;
+
+    function renderFavs() {
+        const favs = JSON.parse(localStorage.getItem('tehilim_favs') || '[]');
+        const container = document.getElementById('favorites-list');
+        if (!container) return;
+        if (favs.length === 0) {
+            container.innerHTML = '<div style="text-align:center;padding:12px;">Sin favoritos</div>';
+            return;
+        }
+        container.innerHTML = favs.map(ch => `
+            <div style="padding:10px; border-bottom:1px solid #222; cursor:pointer;" onclick="loadPsalm(${ch}); closeFavorites();">
+                📖 Salmo ${ch}
+            </div>
+        `).join('');
+    }
+
+    document.getElementById('btn-save-fav').onclick = () => {
+        let favs = JSON.parse(localStorage.getItem('tehilim_favs') || '[]');
+        if (!favs.includes(currentChapter)) {
+            favs.push(currentChapter);
+            localStorage.setItem('tehilim_favs', JSON.stringify(favs));
+            alert("Salmo guardado en favoritos");
+            renderFavs();
+        } else {
+            alert("Ya está en favoritos");
+        }
+    };
+
+    // ---------- WORDPRESS ----------
+    async function fetchExtraFromWordPress(chapter) {
+        if (wordPressCache.has(chapter)) return wordPressCache.get(chapter);
+        const localKey = `nerbot_expl_${chapter}`;
+        const cachedExp = localStorage.getItem(localKey);
+        if (cachedExp) {
+            const extra = JSON.parse(cachedExp);
+            wordPressCache.set(chapter, extra);
+            return extra;
+        }
+        try {
+            const response = await fetchWithTimeout(`https://nerbot.net/wp-json/wp/v2/pages?slug=tehilim-${chapter}`, 5000);
+            const pages = await response.json();
+            if (!pages || pages.length === 0) throw new Error('No encontrado');
+            const content = pages[0].content.rendered;
+            const parser = new DOMParser();
+            const doc = parser.parseFromString(content, 'text/html');
+            let segula = '';
+            const segulaElem = doc.querySelector('.nb-segula');
+            if (segulaElem) segula = replaceHashem(segulaElem.innerText.trim());
+            let explanationHtml = '';
+            const expBox = doc.querySelector('.nb-exp-box');
+            if (expBox) {
+                const expText = expBox.querySelector('.text-exp');
+                if (expText) explanationHtml = replaceHashem(expText.innerHTML);
+            }
+            const extra = { segula, explanationHtml };
+            wordPressCache.set(chapter, extra);
+            localStorage.setItem(localKey, JSON.stringify(extra));
+            return extra;
+        } catch (error) {
+            console.error(`Error WordPress capítulo ${chapter}:`, error);
+            return { segula: '', explanationHtml: '' };
+        }
+    }
+
+    // ---------- SEGULOT ----------
+    async function loadSegulotMap(forceRefresh = false) {
+        if (segulaMap && !forceRefresh) return segulaMap;
+        const storedTime = localStorage.getItem(CACHE_KEY_SEGULOT_TIME);
+        const storedMap = localStorage.getItem(CACHE_KEY_SEGULOT);
+        const now = Date.now();
+        const oneDay = 86400000;
+        if (!forceRefresh && storedMap && storedTime && (now - parseInt(storedTime)) < CACHE_EXPIRY_DAYS * oneDay) {
+            segulaMap = new Map(JSON.parse(storedMap));
+            return segulaMap;
+        }
+        const map = new Map();
+        for (let i = 1; i <= 150; i++) {
+            let extra = wordPressCache.get(i);
+            if (!extra) extra = await fetchExtraFromWordPress(i);
+            if (extra.segula) map.set(i, extra.segula);
+            await new Promise(r => setTimeout(r, 20));
+        }
+        segulaMap = map;
+        localStorage.setItem(CACHE_KEY_SEGULOT, JSON.stringify([...map]));
+        localStorage.setItem(CACHE_KEY_SEGULOT_TIME, now.toString());
+        return segulaMap;
+    }
+
+    async function populateSegulaSelect() {
+        const select = document.getElementById('segula-select');
+        select.innerHTML = '<option value="">Cargando segulot...</option>';
+        try {
+            const map = await loadSegulotMap();
+            const unique = new Set(map.values());
+            select.innerHTML = '<option value="">Selecciona una segulá</option>';
+            for (let seg of unique) {
+                const option = document.createElement('option');
+                option.value = seg;
+                option.textContent = seg;
+                select.appendChild(option);
+            }
+        } catch(e) {
+            select.innerHTML = '<option value="">Error al cargar segulot</option>';
+        }
+    }
+
+    // ---------- RESALTADO Y COMPARTIR ----------
+    let hlBtn = document.getElementById('hl-btn');
+    const HL_SELECTORS = {
+        'vs-heb': '#acc-versos .vs-heb',
+        'vs-fon': '#acc-versos .vs-fon',
+        'vs-esp': '#acc-versos .vs-esp',
+        'text-perla': '.text-perla'
+    };
+    function saveHighlights() {
+        const highlights = [];
+        Object.keys(HL_SELECTORS).forEach(type => {
+            document.querySelectorAll(HL_SELECTORS[type]).forEach((el, idx) => {
+                if (el.querySelectorAll('mark.nb-hl').length) {
+                    highlights.push({ type: type, idx: idx, html: el.innerHTML });
+                }
+            });
+        });
+        localStorage.setItem(`highlights_${currentChapter}`, JSON.stringify(highlights));
+    }
+    function restoreHighlights() {
+        const saved = localStorage.getItem(`highlights_${currentChapter}`);
+        if (!saved) return;
+        let highlights;
+        try { highlights = JSON.parse(saved); } catch(e) { return; }
+        highlights.forEach(h => {
+            const sel = HL_SELECTORS[h.type];
+            if (!sel) return;
+            const target = document.querySelectorAll(sel)[h.idx];
+            if (target && target.innerHTML !== h.html) target.innerHTML = h.html;
+        });
+    }
+    function applyHighlight() {
+        const sel = window.getSelection();
+        if (!sel.rangeCount) return;
+        const range = sel.getRangeAt(0);
+        const mark = document.createElement('mark');
+        mark.className = 'nb-hl';
+        try {
+            range.surroundContents(mark);
+            saveHighlights();
+        } catch(e) {
+            const span = document.createElement('span');
+            span.appendChild(range.extractContents());
+            mark.appendChild(span);
+            range.insertNode(mark);
+            saveHighlights();
+        }
+        sel.removeAllRanges();
+        hlBtn.style.display = 'none';
+    }
+    function removeHighlight(markElement) {
+        const parent = markElement.parentNode;
+        const textNode = document.createTextNode(markElement.textContent);
+        parent.replaceChild(textNode, markElement);
+        saveHighlights();
+    }
+    let selectionTimeout;
+    function handleSelection() {
+        clearTimeout(selectionTimeout);
+        selectionTimeout = setTimeout(() => {
+            const sel = window.getSelection();
+            const text = sel.toString().trim();
+            if (text.length > 2) {
+                const range = sel.getRangeAt(0);
+                const rect = range.getBoundingClientRect();
+                hlBtn.style.display = 'block';
+                hlBtn.style.top = `${rect.top + window.scrollY - 50}px`;
+                hlBtn.style.left = `${rect.left + window.scrollX}px`;
+            } else {
+                hlBtn.style.display = 'none';
+            }
+        }, 20);
+    }
+    document.addEventListener('selectionchange', handleSelection);
+    document.addEventListener('mouseup', handleSelection);
+    document.addEventListener('touchend', () => setTimeout(handleSelection, 200));
+    hlBtn.onclick = applyHighlight;
+    document.addEventListener('click', (e) => {
+        if (e.target.classList && e.target.classList.contains('nb-hl')) {
+            removeHighlight(e.target);
+            e.preventDefault();
+            e.stopPropagation();
+        }
+    });
+
+    // ---------- PERLAS DE SABIDURÍA (Frases célebres) ----------
+    const wisdomPearls = [
+        { text: "El mundo se sostiene sobre tres pilares: la Torá, el servicio a Dios y los actos de bondad.", source: "Pirkei Avot 1:2" },
+        { text: "No está obligado a completar la obra, pero tampoco eres libre de desistir de ella.", source: "Rabí Tarfón, Pirkei Avot 2:21" },
+        { text: "Quien salva una vida, salva al mundo entero.", source: "Talmud, Sanedrín 37a" },
+        { text: "La paz es grande, porque todos los mandamientos están escritos para que la paz reine en el mundo.", source: "Rabí Shimon ben Gamliel" },
+        { text: "El arrepentimiento (teshuvá) y las buenas acciones son como un escudo ante el castigo.", source: "Rambam, Hiljot Teshuvá" },
+        { text: "Un poco de luz disipa mucha oscuridad.", source: "Rabí Najmán de Breslov" },
+        { text: "Quien tiene compasión por las criaturas, recibe compasión del Cielo.", source: "Talmud, Shabat 151b" },
+        { text: "No temas, porque yo estoy contigo; no desmayes, porque yo soy tu Dios.", source: "Isaías 41:10" },
+        { text: "Buscad la paz y procuradla.", source: "Salmos 34:15" },
+        { text: "Amarás a tu prójimo como a ti mismo.", source: "Levítico 19:18" },
+        { text: "La alegría rompe todas las barreras.", source: "Rabí Najmán de Breslov" },
+        { text: "En el lugar donde los arrepentidos se paran, los completamente justos no pueden estar.", source: "Talmud, Berajot 34b" },
+        { text: "El silencio es una cerca para la sabiduría.", source: "Pirkei Avot 3:13" },
+        { text: "No juzgues a tu prójimo hasta que te encuentres en su lugar.", source: "Pirkei Avot 2:4" },
+        { text: "El corazón conoce la amargura de su alma.", source: "Proverbios 14:10" },
+        { text: "Si no soy para mí, ¿quién será para mí? Y si soy solo para mí, ¿qué soy? Y si no es ahora, ¿cuándo?", source: "Hillel, Pirkei Avot 1:14" },
+        { text: "No te preocupes por el día de mañana, pues no sabes lo que traerá el día.", source: "Talmud, Berajot 9b" },
+        { text: "Quien camina con sabios, se hará sabio.", source: "Proverbios 13:20" },
+        { text: "Más vale un puñado de tranquilidad que dos puñados de fatiga.", source: "Kohelet 4:6" },
+        { text: "El justo cae siete veces y se levanta.", source: "Proverbios 24:16" }
+    ];
+
+    function getRandomPearl() {
+        return wisdomPearls[Math.floor(Math.random() * wisdomPearls.length)];
+    }
+
+    // ---------- RENDERIZAR SALMO ----------
+    async function renderPsalm(chapter, tehilimItem, extra) {
+        if (!tehilimItem) {
+            document.getElementById('psalm-content').innerHTML = '<div class="loading">Error: Salmo no encontrado en los datos.</div>';
+            return;
+        }
+        const hebNum = toHebrewNumber(chapter);
+        const titulo = `תהילים פרק ${hebNum}<span style="font-size:0.6rem; margin-left:6px;">(Salmo ${chapter})</span>`;
+        document.getElementById('psalm-title').innerHTML = titulo;
+
+        const segulaTexto = extra.segula ? replaceHashem(extra.segula) : '';
+        const explanationTexto = extra.explanationHtml ? replaceHashem(extra.explanationHtml) : '';
+
+        const segulaDiv = document.getElementById('segula-display');
+        if (segulaTexto) {
+            segulaDiv.innerText = segulaTexto;
+            segulaDiv.style.display = 'block';
+        } else {
+            segulaDiv.style.display = 'none';
+        }
+
+        const verseRowsHtml = buildVerseRows(tehilimItem);
+
+        const pearl = getRandomPearl();
+        const perlaHtml = `
+            <div class="nb-perla-box">
+                <span class="nb-perla-title">💎 Enseñanza de los Sabios</span>
+                <div class="text-perla">${pearl.text}</div>
+                <div class="nb-share-wrapper">
+                    <div class="btn-icon-share" data-type="perla">${shareSvg}</div>
+                </div>
+            </div>
+        `;
+
+        const container = document.getElementById('psalm-content');
+        container.innerHTML = `
+            <div class="nb-accordion nb-acc-active" id="acc-versos">
+                <div class="nb-acc-header">תהילים פרק ${hebNum} · Salmo ${chapter} <span class="nb-icon-state">▲</span></div>
+                <div class="nb-acc-content">
+                    <div id="versos">${verseRowsHtml}</div>
+                    <div class="nb-share-wrapper">
+                        <div class="btn-icon-share" data-type="heb" title="Compartir hebreo">${shareSvg}</div>
+                        <div class="btn-icon-share" data-type="fon" title="Compartir fonética" style="margin-left:8px;">${shareSvg}</div>
+                        <div class="btn-icon-share" data-type="esp" title="Compartir español" style="margin-left:8px;">${shareSvg}</div>
+                    </div>
+                </div>
+            </div>
+            <div class="nb-exp-box">
+                <span class="nb-exp-title">Explicación</span>
+                <div class="text-exp">${explanationTexto || 'No hay explicación disponible.'}</div>
+            </div>
+            ${perlaHtml}
+        `;
+
+        document.querySelectorAll('.nb-accordion').forEach(acc => {
+            const header = acc.querySelector('.nb-acc-header');
+            header.addEventListener('click', () => {
+                acc.classList.toggle('nb-acc-active');
+                const span = header.querySelector('.nb-icon-state');
+                span.innerText = acc.classList.contains('nb-acc-active') ? '▲' : '▼';
+            });
+        });
+
+        document.querySelectorAll('.btn-icon-share').forEach(btn => {
+            btn.addEventListener('click', async (e) => {
+                const type = btn.getAttribute('data-type');
+                let title = '', body = '';
+                if (type === 'heb') {
+                    title = `תהילים פרק ${hebNum}`;
+                    body = shareFrom('#acc-versos .vs-heb');
+                } else if (type === 'fon') {
+                    title = `Tehilim ${chapter}`;
+                    body = shareFrom('#acc-versos .vs-fon');
+                } else if (type === 'esp') {
+                    title = `Salmo ${chapter}`;
+                    body = shareFrom('#acc-versos .vs-esp');
+                } else if (type === 'perla') {
+                    title = `Enseñanza de los Sabios - Salmo ${chapter}`;
+                    body = document.querySelector('.text-perla')?.innerText.trim() || '';
+                }
+                body = replaceHashem(body);
+                const url = `https://nerbot.net/tehilim-online?cap=${chapter}`;
+                const shareText = `📖 *${title}*\n\n${body}\n\n— NerBot.net`;
+                if (navigator.share) {
+                    try { await navigator.share({ title, text: shareText }); } catch(e) {}
+                } else {
+                    navigator.clipboard.writeText(shareText);
+                    alert("📋 Texto copiado al portapapeles.");
+                }
+            });
+        });
+        restoreHighlights();
+    }
+
+    function shareFrom(sel) {
+        return Array.from(document.querySelectorAll(sel))
+            .map(el => el.innerText.trim())
+            .filter(Boolean)
+            .join('\n\n');
+    }
+
+    // ---------- CARGAR SALMO ----------
+    async function loadPsalm(chapter, shouldCount = true) {
+        if (chapter < 1) chapter = 1;
+        if (chapter > 150) chapter = 150;
+        const seq = ++loadSeq;
+        currentChapter = chapter;
+        document.getElementById('chapter-select').value = chapter;
+
+        const url = new URL(window.location);
+        url.searchParams.set('cap', chapter);
+        window.history.replaceState({}, '', url);
+
+        document.title = `Salmo ${chapter} - Tehilim Online | NerBot`;
+        const container = document.getElementById('psalm-content');
+        container.innerHTML = '<div class="loading">Cargando salmo...</div>';
+
+        try {
+            await ensureTehilimData();
+            if (seq !== loadSeq) return;
+            const tehilimItem = globalTehilimData[chapter - 1];
+            if (!tehilimItem) throw new Error("Datos del salmo no encontrados");
+            const extra = await fetchExtraFromWordPress(chapter);
+            if (seq !== loadSeq) return;
+            await renderPsalm(chapter, tehilimItem, extra);
+            if (seq !== loadSeq) return;
+
+            if (shouldCount) {
+                await incrementPersonalCounters();
+                addUniqueChapter(chapter);
+                localStorage.setItem('last_psalm', chapter);
+                localStorage.setItem('last_psalm_date', new Date().toISOString().slice(0,10));
+            }
+            updatePersonalStatsDisplay();
+            updateProgressBar();
+        } catch(e) {
+            console.error(e);
+            if (seq !== loadSeq) return;
+            container.innerHTML = '<div class="loading">Error al cargar el salmo. Intenta de nuevo.</div>';
+        }
+    }
+
+    // Navegación
+    async function prevChapter() {
+        let newChapter;
+        if (currentMode === 'calendar') {
+            const idx = currentDayRange.chapters.indexOf(currentChapter);
+            if (idx > 0) {
+                newChapter = currentDayRange.chapters[idx - 1];
+            } else {
+                await changeDay(-1);
+                newChapter = currentDayRange.chapters[currentDayRange.chapters.length - 1];
+            }
+        } else {
+            newChapter = currentChapter - 1;
+            if (newChapter < 1) newChapter = 150;
+        }
+        if (newChapter !== undefined) await loadPsalm(newChapter, true);
+    }
+
+    async function nextChapter() {
+        let newChapter;
+        if (currentMode === 'calendar') {
+            const idx = currentDayRange.chapters.indexOf(currentChapter);
+            if (idx < currentDayRange.chapters.length - 1) {
+                newChapter = currentDayRange.chapters[idx + 1];
+            } else {
+                await changeDay(1);
+                newChapter = currentDayRange.chapters[0];
+            }
+        } else {
+            newChapter = currentChapter + 1;
+            if (newChapter > 150) newChapter = 1;
+        }
+        if (newChapter !== undefined) await loadPsalm(newChapter, true);
+    }
+
+    async function setMode(mode, chapter) {
+        if (chapter) currentChapter = chapter;
+        if (mode === currentMode && !chapter) return;
+        currentMode = mode;
+        document.querySelectorAll('.mode-btn').forEach(btn => btn.classList.remove('active'));
+        document.querySelector(`.mode-btn[data-mode="${mode}"]`).classList.add('active');
+        document.getElementById('number-controls').style.display = mode === 'number' ? 'flex' : 'none';
+        document.getElementById('segula-controls').style.display = mode === 'segula' ? 'flex' : 'none';
+
+        if (mode === 'calendar') {
+            await updateCurrentDayRange(currentDate);
+            currentChapter = currentDayRange.chapters[0];
+            await loadPsalm(currentChapter, true);
+        } else if (mode === 'number') {
+            await loadPsalm(currentChapter, true);
+        }
+    }
+
+    // ---------- EVENTOS E INICIALIZACIÓN ----------
+    document.getElementById('btn-go-number').addEventListener('click', async () => {
+        const chap = parseInt(document.getElementById('chapter-select').value);
+        if (!isNaN(chap)) await setMode('number', chap);
+    });
+    const btnPrevTop = document.getElementById('btn-prev');
+    const btnNextTop = document.getElementById('btn-next');
+    const btnPrevBottom = document.getElementById('btn-prev-bottom');
+    const btnNextBottom = document.getElementById('btn-next-bottom');
+    btnPrevTop.onclick = prevChapter;
+    btnNextTop.onclick = nextChapter;
+    btnPrevBottom.onclick = prevChapter;
+    btnNextBottom.onclick = nextChapter;
+
+    document.getElementById('btn-go-segula').addEventListener('click', async () => {
+        const seg = document.getElementById('segula-select').value;
+        if (!seg) return;
+        if (!segulaMap) {
+            const select = document.getElementById('segula-select');
+            select.innerHTML = '<option value="">Cargando segulot, espere...</option>';
+            await loadSegulotMap();
+            await populateSegulaSelect();
+        }
+        for (let [chap, s] of segulaMap) {
+            if (s === seg) {
+                await setMode('number', chap);
+                break;
+            }
+        }
+    });
+    document.querySelectorAll('.mode-btn').forEach(btn => {
+        btn.addEventListener('click', () => setMode(btn.getAttribute('data-mode')));
+    });
+
+    const chapterSelect = document.getElementById('chapter-select');
+    for (let i = 1; i <= 150; i++) {
+        const opt = document.createElement('option');
+        opt.value = i;
+        opt.textContent = `Capítulo ${i}`;
+        chapterSelect.appendChild(opt);
+    }
+
+    (async () => {
+        await initPersonalStats();
+        await trackUniqueVisit();
+        try {
+            await ensureTehilimData();
+            await updateCurrentDayRange(new Date());
+            const landingCounted = await handleLandingCount();
+
+            const urlParams = new URLSearchParams(window.location.search);
+            const capParam = urlParams.get('cap');
+            let initialChapter = currentDayRange.chapters[0];
+            if (capParam && !isNaN(parseInt(capParam))) {
+                initialChapter = parseInt(capParam);
+                if (initialChapter < 1) initialChapter = 1;
+                if (initialChapter > 150) initialChapter = 150;
+            } else {
+                const lastPsalm = localStorage.getItem('last_psalm');
+                const lastDate = localStorage.getItem('last_psalm_date');
+                const todayStr = new Date().toISOString().slice(0,10);
+                if (lastPsalm && lastDate === todayStr) {
+                    initialChapter = parseInt(lastPsalm);
+                }
+            }
+            currentChapter = initialChapter;
+            await loadPsalm(currentChapter, !landingCounted);
+            currentMode = 'calendar';
+            document.querySelectorAll('.mode-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelector('.mode-btn[data-mode="calendar"]').classList.add('active');
+            document.getElementById('number-controls').style.display = 'none';
+            document.getElementById('segula-controls').style.display = 'none';
+            loadSegulotMap().then(() => populateSegulaSelect()).catch(console.error);
+        } catch(e) {
+            console.error("Error crítico en inicio", e);
+            document.getElementById('psalm-content').innerHTML = '<div class="loading">Error de conexión. Recarga la página.</div>';
+        }
+    })();
+
+    const shareSvg = `<svg viewBox="0 0 24 24" width="20" height="20" fill="var(--nb-gold)"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z"/></svg>`;
+</script>
+</body>
+</html>
